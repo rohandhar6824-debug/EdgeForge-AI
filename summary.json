@@ -1,0 +1,1129 @@
+{
+  "models": {
+    "qwen": {
+      "name": "Qwen3-0.6B",
+      "performance": {
+        "prefill": {
+          "graph": 617.57681075,
+          "native": 654.9683925,
+          "saved": -6.0545637561408405,
+          "matmul": 92.10368865137855,
+          "packing": 2.8731561846822586
+        },
+        "decode": {
+          "graph": 37.18914953125,
+          "native": 31.34971359375,
+          "saved": 15.701988378607934,
+          "matmul": 63.19217219732548,
+          "packing": 12.8892681255333
+        }
+      },
+      "cases": {
+        "schedule": {
+          "length": 192,
+          "matched": 192,
+          "diffs": {
+            "level0": [],
+            "native": [],
+            "residual": [],
+            "level4": [
+              28,
+              163,
+              183
+            ]
+          },
+          "checks": [],
+          "exact": true,
+          "stopped": false,
+          "free_length": 192
+        },
+        "library": {
+          "length": 135,
+          "matched": 135,
+          "diffs": {
+            "level0": [],
+            "native": [
+              127
+            ],
+            "residual": [
+              127
+            ],
+            "level4": [
+              41,
+              66,
+              127
+            ]
+          },
+          "checks": [
+            {
+              "position": 127,
+              "before": 323,
+              "after": 8266,
+              "gap": 0.0001392364501953125,
+              "verified_gap": 0.00020599365234375,
+              "calls": 127,
+              "seconds": 138.947067
+            }
+          ],
+          "exact": true,
+          "stopped": true,
+          "free_length": 135
+        }
+      }
+    },
+    "smol": {
+      "name": "SmolLM2-135M",
+      "performance": {
+        "prefill": {
+          "graph": 358.71759275,
+          "native": 398.51954875,
+          "saved": -11.095624191406483,
+          "matmul": 79.40744682907636,
+          "packing": 5.145437529353034
+        },
+        "decode": {
+          "graph": 22.931242578125,
+          "native": 19.765494375,
+          "saved": 13.805393198120598,
+          "matmul": 27.57887812160008,
+          "packing": 6.736041581574563
+        }
+      },
+      "cases": {
+        "schedule": {
+          "length": 192,
+          "matched": 192,
+          "diffs": {
+            "level0": [],
+            "native": [],
+            "residual": [],
+            "level4": []
+          },
+          "checks": [],
+          "exact": true,
+          "stopped": false,
+          "free_length": 192
+        },
+        "library": {
+          "length": 192,
+          "matched": 192,
+          "diffs": {
+            "level0": [],
+            "native": [],
+            "residual": [],
+            "level4": [
+              72,
+              88,
+              96
+            ]
+          },
+          "checks": [],
+          "exact": true,
+          "stopped": false,
+          "free_length": 192
+        }
+      }
+    },
+    "s360": {
+      "name": "SmolLM2-360M",
+      "performance": {
+        "prefill": {
+          "graph": 979.3214935,
+          "native": 901.08971,
+          "saved": 7.988365824628973,
+          "matmul": 86.5200494341879,
+          "packing": 3.171697890554525
+        },
+        "decode": {
+          "graph": 37.649608828125,
+          "native": 37.67245134375,
+          "saved": -0.06067132258738006,
+          "matmul": 40.925908262591676,
+          "packing": 5.231451965120307
+        }
+      },
+      "cases": {
+        "schedule": {
+          "length": 192,
+          "matched": 192,
+          "diffs": {
+            "level0": [],
+            "native": [],
+            "residual": [],
+            "level4": []
+          },
+          "checks": [],
+          "exact": true,
+          "stopped": false,
+          "free_length": 192
+        },
+        "library": {
+          "length": 192,
+          "matched": 192,
+          "diffs": {
+            "level0": [],
+            "native": [],
+            "residual": [],
+            "level4": [
+              3,
+              44,
+              81,
+              168
+            ]
+          },
+          "checks": [],
+          "exact": true,
+          "stopped": false,
+          "free_length": 192
+        }
+      }
+    },
+    "q25": {
+      "name": "Qwen2.5-0.5B",
+      "performance": {
+        "prefill": {
+          "graph": 990.978511,
+          "native": 951.60823525,
+          "saved": 3.9728687668788454,
+          "matmul": 89.75111833397557,
+          "packing": 3.1481822768032495
+        },
+        "decode": {
+          "graph": 57.98102440625,
+          "native": 53.953352203125,
+          "saved": 6.946535085176664,
+          "matmul": 37.78607295189667,
+          "packing": 3.913472529908969
+        }
+      },
+      "cases": {
+        "schedule": {
+          "length": 192,
+          "matched": 192,
+          "diffs": {
+            "level0": [],
+            "native": [],
+            "residual": [],
+            "level4": [
+              109,
+              114
+            ]
+          },
+          "checks": [],
+          "exact": true,
+          "stopped": false,
+          "free_length": 192
+        },
+        "library": {
+          "length": 192,
+          "matched": 192,
+          "diffs": {
+            "level0": [],
+            "native": [],
+            "residual": [],
+            "level4": [
+              115
+            ]
+          },
+          "checks": [
+            {
+              "position": 115,
+              "before": 11,
+              "after": 11,
+              "gap": 0.00092315673828125,
+              "verified_gap": 0.00031280517578125,
+              "calls": 115,
+              "seconds": 13.372352003
+            }
+          ],
+          "exact": true,
+          "stopped": false,
+          "free_length": 192
+        }
+      }
+    }
+  },
+  "checks": [
+    {
+      "key": "qwen",
+      "prompt": "library",
+      "position": 127,
+      "before": 323,
+      "after": 8266,
+      "gap": 0.0001392364501953125,
+      "verified_gap": 0.00020599365234375,
+      "calls": 127,
+      "seconds": 138.947067,
+      "bulk": 8266,
+      "bulk_gap": 0.00019073486328125,
+      "bulk_seconds": 3.92072707,
+      "bulk_exact": true
+    },
+    {
+      "key": "q25",
+      "prompt": "library",
+      "position": 115,
+      "before": 11,
+      "after": 11,
+      "gap": 0.00092315673828125,
+      "verified_gap": 0.00031280517578125,
+      "calls": 115,
+      "seconds": 13.372352003,
+      "bulk": 11,
+      "bulk_gap": 0.000308990478515625,
+      "bulk_seconds": 5.162492722,
+      "bulk_exact": true
+    }
+  ],
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "cross": [
+    {
+      "model": "smol",
+      "runtime": "1.27.0",
+      "position": 52,
+      "prior_tokens": 122,
+      "reference": 260,
+      "candidate": 253,
+      "cells": {
+        "0/0": {
+          "winner": 260,
+          "lead": 0.020111083984375,
+          "reference_score": 6.95016622543335,
+          "candidate_score": 6.930055141448975,
+          "delta": 0.020111083984375,
+          "sha256": "3afe1bdb9d1e42202f141911316be191a85ca25d9b29d465f5abbf81951a2848"
+        },
+        "0/4": {
+          "winner": 253,
+          "lead": 0.021558761596679688,
+          "reference_score": 6.904589653015137,
+          "candidate_score": 6.926148414611816,
+          "delta": -0.021558761596679688,
+          "sha256": "f9d8cf5f7455ae2b6452c82bc4980da47612379a2f561ef6b783a7ac4138b24a"
+        },
+        "4/0": {
+          "winner": 260,
+          "lead": 0.05552959442138672,
+          "reference_score": 6.957530498504639,
+          "candidate_score": 6.902000904083252,
+          "delta": 0.05552959442138672,
+          "sha256": "527bdf05ded57067870c08878db2a6d36709453f8ab885a7520458de3dcb6c25"
+        },
+        "4/4": {
+          "winner": 253,
+          "lead": 0.008148670196533203,
+          "reference_score": 7.038615703582764,
+          "candidate_score": 7.046764373779297,
+          "delta": -0.008148670196533203,
+          "sha256": "e35bed9e4b87001e8a5d20bd29872b7be6a0907986a47363a32d57011516dfbe"
+        }
+      }
+    },
+    {
+      "model": "smol",
+      "runtime": "1.27.0",
+      "position": 96,
+      "prior_tokens": 166,
+      "reference": 351,
+      "candidate": 429,
+      "cells": {
+        "0/0": {
+          "winner": 351,
+          "lead": 0.07338333129882812,
+          "reference_score": 22.602375030517578,
+          "candidate_score": 22.52899169921875,
+          "delta": 0.07338333129882812,
+          "sha256": "d4cf9c04249d0ec50e56c9d460236073d7b7557327dff46fe200d0f0fa102484"
+        },
+        "0/4": {
+          "winner": 351,
+          "lead": 0.0054035186767578125,
+          "reference_score": 22.39463233947754,
+          "candidate_score": 22.38922882080078,
+          "delta": 0.0054035186767578125,
+          "sha256": "38e8ec1c1f2804b1b4554a5a5e01c3bce0517cfc29095741144667381cf4d9e9"
+        },
+        "4/0": {
+          "winner": 351,
+          "lead": 0.0573272705078125,
+          "reference_score": 22.688379287719727,
+          "candidate_score": 22.631052017211914,
+          "delta": 0.0573272705078125,
+          "sha256": "a62203bfb20ab61593804c0cc1b89c83beb96f6e8e9f2ccc80b689927963af66"
+        },
+        "4/4": {
+          "winner": 429,
+          "lead": 0.018573760986328125,
+          "reference_score": 22.686403274536133,
+          "candidate_score": 22.70497703552246,
+          "delta": -0.018573760986328125,
+          "sha256": "66f542f8ac81b05e30c263dfcdc02da8423d7000733ef9703690abad81e3c8ba"
+        }
+      }
+    },
+    {
+      "model": "smol",
+      "runtime": "1.27.0",
+      "position": 124,
+      "prior_tokens": 194,
+      "reference": 2755,
+      "candidate": 253,
+      "cells": {
+        "0/0": {
+          "winner": 2755,
+          "lead": 0.12380027770996094,
+          "reference_score": 22.55301856994629,
+          "candidate_score": 22.427396774291992,
+          "delta": 0.12562179565429688,
+          "sha256": "254ef7e1a8f11e4e645304addc1728854a4a2d4e7dfc5fe1f031ce6538ab6c3b"
+        },
+        "0/4": {
+          "winner": 2755,
+          "lead": 0.10879325866699219,
+          "reference_score": 22.69794273376465,
+          "candidate_score": 22.589149475097656,
+          "delta": 0.10879325866699219,
+          "sha256": "522b1ed9ffc7157c9d72301b46180c2e6d2794c0e9ba7fbfeb8093a2d25b7979"
+        },
+        "4/0": {
+          "winner": 2755,
+          "lead": 0.05616188049316406,
+          "reference_score": 22.547651290893555,
+          "candidate_score": 22.453289031982422,
+          "delta": 0.09436225891113281,
+          "sha256": "8c4991845a6f6424231f27c291314134a8e271483e38b4d921c5582e3df63dd6"
+        },
+        "4/4": {
+          "winner": 253,
+          "lead": 0.017396926879882812,
+          "reference_score": 22.532278060913086,
+          "candidate_score": 22.54967498779297,
+          "delta": -0.017396926879882812,
+          "sha256": "fb9bbe6031c989915a666520616e2e39941f1aa2ffe74ed2778cf70b3da04251"
+        }
+      }
+    },
+    {
+      "model": "smol",
+      "runtime": "1.32.0",
+      "position": 72,
+      "prior_tokens": 142,
+      "reference": 327,
+      "candidate": 284,
+      "cells": {
+        "0/0": {
+          "winner": 327,
+          "lead": 0.186279296875,
+          "reference_score": 28.72657012939453,
+          "candidate_score": 28.54029083251953,
+          "delta": 0.186279296875,
+          "sha256": "8cc0e963f4ae65074fda703385b199b36727f747b2b4e41871655a52301ac520"
+        },
+        "0/4": {
+          "winner": 327,
+          "lead": 0.1321392059326172,
+          "reference_score": 28.666629791259766,
+          "candidate_score": 28.53449058532715,
+          "delta": 0.1321392059326172,
+          "sha256": "e59c46e6ebec06bbb974d0d56cbc37e6b962e7a25d3d0fab6bb37a8dba656e4a"
+        },
+        "4/0": {
+          "winner": 327,
+          "lead": 0.1468067169189453,
+          "reference_score": 28.736366271972656,
+          "candidate_score": 28.58955955505371,
+          "delta": 0.1468067169189453,
+          "sha256": "d0fb069038f2144a6f4459b9e5ba1d58384140ed3f1cd59ff59e23b0f8babf22"
+        },
+        "4/4": {
+          "winner": 284,
+          "lead": 0.046855926513671875,
+          "reference_score": 28.739126205444336,
+          "candidate_score": 28.785982131958008,
+          "delta": -0.046855926513671875,
+          "sha256": "281ce38be594ce4624b80aecb6db8c8555301d5ca54f443866dcc22ff899ec72"
+        }
+      }
+    },
+    {
+      "model": "smol",
+      "runtime": "1.32.0",
+      "position": 88,
+      "prior_tokens": 158,
+      "reference": 3102,
+      "candidate": 4971,
+      "cells": {
+        "0/0": {
+          "winner": 3102,
+          "lead": 0.06185436248779297,
+          "reference_score": 12.567673683166504,
+          "candidate_score": 12.505819320678711,
+          "delta": 0.06185436248779297,
+          "sha256": "a0c79efb5f62d2af8f2273cdfaf3dabddb4a8d91eeaaef10355e2b3913eaf629"
+        },
+        "0/4": {
+          "winner": 4971,
+          "lead": 0.08814811706542969,
+          "reference_score": 12.532777786254883,
+          "candidate_score": 12.620925903320312,
+          "delta": -0.08814811706542969,
+          "sha256": "01d212b4320e364deb660cbfb8551018300612833a0621d0857390c90ad62ee8"
+        },
+        "4/0": {
+          "winner": 3102,
+          "lead": 0.017090797424316406,
+          "reference_score": 12.717816352844238,
+          "candidate_score": 12.700725555419922,
+          "delta": 0.017090797424316406,
+          "sha256": "505e80fdc850fcbef9c41e708adf7a8270c2f2001023f5443357801a4a4993f8"
+        },
+        "4/4": {
+          "winner": 4971,
+          "lead": 0.057669639587402344,
+          "reference_score": 12.95317268371582,
+          "candidate_score": 13.010842323303223,
+          "delta": -0.057669639587402344,
+          "sha256": "a53539b05ebe8f96743676c757e84c2dc70473b78d34de8674fe6c63cb5ef5e0"
+        }
+      }
+    },
+    {
+      "model": "smol",
+      "runtime": "1.32.0",
+      "position": 96,
+      "prior_tokens": 166,
+      "reference": 351,
+      "candidate": 429,
+      "cells": {
+        "0/0": {
+          "winner": 351,
+          "lead": 0.07338714599609375,
+          "reference_score": 22.602386474609375,
+          "candidate_score": 22.52899932861328,
+          "delta": 0.07338714599609375,
+          "sha256": "35720e94c4ddc7c04ae942be166beb85e420a3612defa190abf1cc52a9fa261e"
+        },
+        "0/4": {
+          "winner": 429,
+          "lead": 0.11153030395507812,
+          "reference_score": 22.43459129333496,
+          "candidate_score": 22.54612159729004,
+          "delta": -0.11153030395507812,
+          "sha256": "0fb163523d601ebb20d595a50ff10ee1c77f50ae0a59eaff7a854e1f6cfb1ac7"
+        },
+        "4/0": {
+          "winner": 351,
+          "lead": 0.07347869873046875,
+          "reference_score": 22.64153480529785,
+          "candidate_score": 22.568056106567383,
+          "delta": 0.07347869873046875,
+          "sha256": "5a58f61eaf609477758e52eb82f24068c02ad09d5f9ccdeb37136f291416474d"
+        },
+        "4/4": {
+          "winner": 429,
+          "lead": 0.032558441162109375,
+          "reference_score": 22.531265258789062,
+          "candidate_score": 22.563823699951172,
+          "delta": -0.032558441162109375,
+          "sha256": "14effc6dcc651d24e54e184caf1920bcdcaf872823e0c5cbbd466e9ef20de6a9"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.27.0",
+      "position": 3,
+      "prior_tokens": 73,
+      "reference": 378,
+      "candidate": 476,
+      "cells": {
+        "0/0": {
+          "winner": 378,
+          "lead": 0.06018352508544922,
+          "reference_score": 15.040912628173828,
+          "candidate_score": 14.980729103088379,
+          "delta": 0.06018352508544922,
+          "sha256": "5788a738ab36d12c3abd0b3a64bfe4960d8a8e626300b255dc1077828430a3a7"
+        },
+        "0/4": {
+          "winner": 378,
+          "lead": 0.09861946105957031,
+          "reference_score": 15.007233619689941,
+          "candidate_score": 14.908614158630371,
+          "delta": 0.09861946105957031,
+          "sha256": "e6e9e7396ae69f4e92c53a6a0b1155e4f6b5421b0e267578a6fdfb86bc857224"
+        },
+        "4/0": {
+          "winner": 378,
+          "lead": 0.045871734619140625,
+          "reference_score": 15.123255729675293,
+          "candidate_score": 15.077383995056152,
+          "delta": 0.045871734619140625,
+          "sha256": "304afe3301a4002b0eb1cac37a419d7a3e53323a1b13298775811ddcf82d556e"
+        },
+        "4/4": {
+          "winner": 476,
+          "lead": 0.0772867202758789,
+          "reference_score": 15.069520950317383,
+          "candidate_score": 15.146807670593262,
+          "delta": -0.0772867202758789,
+          "sha256": "f5170631e17bd0e0789e4aad41ecabb9a4d7bb30ed84f6a81a54483d4b8f19d9"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.27.0",
+      "position": 128,
+      "prior_tokens": 198,
+      "reference": 2093,
+      "candidate": 983,
+      "cells": {
+        "0/0": {
+          "winner": 2093,
+          "lead": 0.07331657409667969,
+          "reference_score": 20.222436904907227,
+          "candidate_score": 20.149120330810547,
+          "delta": 0.07331657409667969,
+          "sha256": "d3e9d48ec556986313baeac3271ea9190ebc4bb821bba023be560daad49308cd"
+        },
+        "0/4": {
+          "winner": 2093,
+          "lead": 0.153411865234375,
+          "reference_score": 20.31599235534668,
+          "candidate_score": 20.162580490112305,
+          "delta": 0.153411865234375,
+          "sha256": "67db9d79d41bc570f072a2828b3ec4e726343f936736bd3f92bf8d93e6022891"
+        },
+        "4/0": {
+          "winner": 2093,
+          "lead": 0.07729148864746094,
+          "reference_score": 20.190431594848633,
+          "candidate_score": 20.113140106201172,
+          "delta": 0.07729148864746094,
+          "sha256": "c9fba9ccc515d232d4c3979c0164ea1f8d6147d5b159ad4338f8db1d22734329"
+        },
+        "4/4": {
+          "winner": 983,
+          "lead": 0.0057621002197265625,
+          "reference_score": 20.08638572692871,
+          "candidate_score": 20.092147827148438,
+          "delta": -0.0057621002197265625,
+          "sha256": "49367dda6f12e40ddf43d68d888903d6bf899ad02282a619d9cd3c318e2be758"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.27.0",
+      "position": 167,
+      "prior_tokens": 237,
+      "reference": 699,
+      "candidate": 5221,
+      "cells": {
+        "0/0": {
+          "winner": 699,
+          "lead": 0.0695037841796875,
+          "reference_score": 23.698741912841797,
+          "candidate_score": 23.62923812866211,
+          "delta": 0.0695037841796875,
+          "sha256": "694f805092d520379674ab3bdff11e79b978a8a9cbb90d01f0d7501965cf4489"
+        },
+        "0/4": {
+          "winner": 699,
+          "lead": 0.06974601745605469,
+          "reference_score": 23.72939109802246,
+          "candidate_score": 23.659645080566406,
+          "delta": 0.06974601745605469,
+          "sha256": "0a495d0486714d96402e071d9645e44c70845ea7161707f5225e436bbd865842"
+        },
+        "4/0": {
+          "winner": 699,
+          "lead": 0.05877685546875,
+          "reference_score": 23.670677185058594,
+          "candidate_score": 23.611900329589844,
+          "delta": 0.05877685546875,
+          "sha256": "b8844fed1a2f85ab5b3b3e8ba3e607e4fab79a92f32cfd1f0c4655a8ab73744d"
+        },
+        "4/4": {
+          "winner": 5221,
+          "lead": 0.002056121826171875,
+          "reference_score": 23.583587646484375,
+          "candidate_score": 23.585643768310547,
+          "delta": -0.002056121826171875,
+          "sha256": "ea66d9883230bf016d2ad7afdcd53531dccbe9dbc7183742ad58014cfdc6a78c"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.27.0",
+      "position": 168,
+      "prior_tokens": 238,
+      "reference": 30,
+      "candidate": 28,
+      "cells": {
+        "0/0": {
+          "winner": 30,
+          "lead": 0.028264999389648438,
+          "reference_score": 21.605224609375,
+          "candidate_score": 21.57695960998535,
+          "delta": 0.028264999389648438,
+          "sha256": "820874c6fe9adcbc0180199714c6eab117d6bbdc3dd721c4fad66866c18eea1f"
+        },
+        "0/4": {
+          "winner": 28,
+          "lead": 0.006500244140625,
+          "reference_score": 21.717384338378906,
+          "candidate_score": 21.72388458251953,
+          "delta": -0.006500244140625,
+          "sha256": "72574c08126a362bdedff0b9a7e94c8f5c37581d763258f3da507862964d2d16"
+        },
+        "4/0": {
+          "winner": 30,
+          "lead": 0.0070285797119140625,
+          "reference_score": 21.56331443786621,
+          "candidate_score": 21.556285858154297,
+          "delta": 0.0070285797119140625,
+          "sha256": "b1b2e11c1a9d4fb417395eda939d90320d432fee2d12a7f785cd4e21cfe18873"
+        },
+        "4/4": {
+          "winner": 28,
+          "lead": 0.025972366333007812,
+          "reference_score": 21.52114486694336,
+          "candidate_score": 21.547117233276367,
+          "delta": -0.025972366333007812,
+          "sha256": "8d1677d2e6335f078f7c0f8af3432aa7dc2f6ccf3c04d0ba31fbe855818330e7"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.32.0",
+      "position": 3,
+      "prior_tokens": 73,
+      "reference": 378,
+      "candidate": 476,
+      "cells": {
+        "0/0": {
+          "winner": 378,
+          "lead": 0.0601959228515625,
+          "reference_score": 15.04091739654541,
+          "candidate_score": 14.980721473693848,
+          "delta": 0.0601959228515625,
+          "sha256": "c24e55c4c720924de724958b958b492105c4a16bd862e221a7f82ec91a65fa33"
+        },
+        "0/4": {
+          "winner": 476,
+          "lead": 0.025865554809570312,
+          "reference_score": 15.075428009033203,
+          "candidate_score": 15.101293563842773,
+          "delta": -0.025865554809570312,
+          "sha256": "0d6123220a0f3ecb31b69c42af072458e86aff01446c9033aac09b33fdeb4c11"
+        },
+        "4/0": {
+          "winner": 378,
+          "lead": 0.01611328125,
+          "reference_score": 15.093038558959961,
+          "candidate_score": 15.076925277709961,
+          "delta": 0.01611328125,
+          "sha256": "405ad09f16f635edab36c147dc18fdac3123ca320e5d1ff9b72562b018c0cb6d"
+        },
+        "4/4": {
+          "winner": 476,
+          "lead": 0.05627918243408203,
+          "reference_score": 15.0867338180542,
+          "candidate_score": 15.143013000488281,
+          "delta": -0.05627918243408203,
+          "sha256": "c92879929d28fa5e0361b1792f1b70d669ef5b1e52f7696f138c72401df10114"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.32.0",
+      "position": 44,
+      "prior_tokens": 114,
+      "reference": 3012,
+      "candidate": 4421,
+      "cells": {
+        "0/0": {
+          "winner": 3012,
+          "lead": 0.11355018615722656,
+          "reference_score": 20.13656234741211,
+          "candidate_score": 20.023012161254883,
+          "delta": 0.11355018615722656,
+          "sha256": "221e0edab31c3e3775683ce90b60dc1037b79909292d5872b47a85a314dc0eda"
+        },
+        "0/4": {
+          "winner": 3012,
+          "lead": 0.09674644470214844,
+          "reference_score": 20.16402244567871,
+          "candidate_score": 20.067276000976562,
+          "delta": 0.09674644470214844,
+          "sha256": "ddc3fb519c43573b1ea313054d50d570ee0096029d3704fea5f73b7081b4e95c"
+        },
+        "4/0": {
+          "winner": 3012,
+          "lead": 0.05405616760253906,
+          "reference_score": 20.141584396362305,
+          "candidate_score": 20.087528228759766,
+          "delta": 0.05405616760253906,
+          "sha256": "6da0b7045657f0284f0da217aca1a9fa7b1d71882f6426a73f88b1fe09ab0eff"
+        },
+        "4/4": {
+          "winner": 4421,
+          "lead": 0.014087677001953125,
+          "reference_score": 20.077178955078125,
+          "candidate_score": 20.091266632080078,
+          "delta": -0.014087677001953125,
+          "sha256": "ee56a2b04b28adf300b84f774bc66e1ec7d1727d4ba22ed60651741b8c439f34"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.32.0",
+      "position": 81,
+      "prior_tokens": 151,
+      "reference": 21281,
+      "candidate": 13557,
+      "cells": {
+        "0/0": {
+          "winner": 21281,
+          "lead": 0.014148712158203125,
+          "reference_score": 16.153507232666016,
+          "candidate_score": 16.139358520507812,
+          "delta": 0.014148712158203125,
+          "sha256": "716640ab5a5b2a35ae4890def36494318e76833e740b983cb65d59704a529dc5"
+        },
+        "0/4": {
+          "winner": 13557,
+          "lead": 0.08040618896484375,
+          "reference_score": 16.040210723876953,
+          "candidate_score": 16.120616912841797,
+          "delta": -0.08040618896484375,
+          "sha256": "24754f94b4e791fdd7fe326823b54549920430a6eb889887f91ef8ab55239827"
+        },
+        "4/0": {
+          "winner": 21281,
+          "lead": 0.055755615234375,
+          "reference_score": 16.167146682739258,
+          "candidate_score": 16.111391067504883,
+          "delta": 0.055755615234375,
+          "sha256": "6bda4206af4e0c1fe2f0825e0bff4a6e305e26cab48d7b3f13d0d05cd10ee9db"
+        },
+        "4/4": {
+          "winner": 13557,
+          "lead": 0.07875251770019531,
+          "reference_score": 15.961633682250977,
+          "candidate_score": 16.040386199951172,
+          "delta": -0.07875251770019531,
+          "sha256": "d9b174ae6edc8c5a04640bbd0b7e3aa06af0c5c2e887523b354c6c6e182e939b"
+        }
+      }
+    },
+    {
+      "model": "s360",
+      "runtime": "1.32.0",
+      "position": 168,
+      "prior_tokens": 238,
+      "reference": 30,
+      "candidate": 28,
+      "cells": {
+        "0/0": {
+          "winner": 30,
+          "lead": 0.02826690673828125,
+          "reference_score": 21.605226516723633,
+          "candidate_score": 21.57695960998535,
+          "delta": 0.02826690673828125,
+          "sha256": "70f9b45a59714a19b6dd120d25de043473c7509a227fe50414aabd9eb179f6fb"
+        },
+        "0/4": {
+          "winner": 30,
+          "lead": 0.034503936767578125,
+          "reference_score": 21.617122650146484,
+          "candidate_score": 21.582618713378906,
+          "delta": 0.034503936767578125,
+          "sha256": "28ca555367a13aad984db18c0c89815e223eed52637d60eab21a10def9b930cc"
+        },
+        "4/0": {
+          "winner": 30,
+          "lead": 0.02657318115234375,
+          "reference_score": 21.56509017944336,
+          "candidate_score": 21.538516998291016,
+          "delta": 0.02657318115234375,
+          "sha256": "8e65929630eaa5236f7d32f72833252a5058a76a72f3c4eb0aa1f0cfc2b3d9dd"
+        },
+        "4/4": {
+          "winner": 28,
+          "lead": 0.011793136596679688,
+          "reference_score": 21.423967361450195,
+          "candidate_score": 21.435760498046875,
+          "delta": -0.011793136596679688,
+          "sha256": "7642e6424bb14420d3b8a4f0893f668dec874c386a3a1cb76b852abe92986272"
+        }
+      }
+    },
+    {
+      "model": "qwen",
+      "runtime": "1.32.0",
+      "position": 28,
+      "prior_tokens": 95,
+      "reference": 279,
+      "candidate": 8580,
+      "cells": {
+        "0/0": {
+          "winner": 279,
+          "lead": 0.017477035522460938,
+          "reference_score": 20.6722469329834,
+          "candidate_score": 20.654769897460938,
+          "delta": 0.017477035522460938,
+          "sha256": "70f5ad37c961e73438162f6269f89aa2160c51e14ef5e0a43ab239e08d13eea2"
+        },
+        "0/4": {
+          "winner": 8580,
+          "lead": 0.019876480102539062,
+          "reference_score": 20.552959442138672,
+          "candidate_score": 20.57283592224121,
+          "delta": -0.019876480102539062,
+          "sha256": "ac7d423fb99bd30c1646239a5c4edd50db2edebdb2fa8e07a663a9815db6f08b"
+        },
+        "4/0": {
+          "winner": 8580,
+          "lead": 0.09397697448730469,
+          "reference_score": 20.660371780395508,
+          "candidate_score": 20.754348754882812,
+          "delta": -0.09397697448730469,
+          "sha256": "9a1eb876817c33ef95d9a5bb38eadb7e6894c52704d396c1efc0d20c2e626542"
+        },
+        "4/4": {
+          "winner": 8580,
+          "lead": 0.016492843627929688,
+          "reference_score": 20.59937858581543,
+          "candidate_score": 20.61587142944336,
+          "delta": -0.016492843627929688,
+          "sha256": "af37b5f0a947f48e71c8ce3fc22e8b6e62ed2572f9f0eb19683827645da7e860"
+        }
+      }
+    }
+  ],
+  "recovery": {
+    "position": 28,
+    "runtime": "1.32.0",
+    "backend": "avx2",
+    "history": [
+      151644,
+      872,
+      198,
+      6639,
+      610,
+      264,
+      1156,
+      4666,
+      5458,
+      1246,
+      264,
+      13940,
+      36769,
+      2326,
+      6887,
+      1667,
+      4778,
+      98585,
+      13,
+      5443,
+      264,
+      882,
+      30128,
+      315,
+      1378,
+      323,
+      6887,
+      448,
+      28316,
+      220,
+      20,
+      11,
+      220,
+      18,
+      323,
+      220,
+      19,
+      11,
+      678,
+      32011,
+      518,
+      882,
+      7168,
+      13,
+      12554,
+      1526,
+      279,
+      24808,
+      323,
+      10339,
+      8580,
+      882,
+      304,
+      911,
+      220,
+      17,
+      17,
+      15,
+      4244,
+      13,
+      151645,
+      198,
+      151644,
+      77091,
+      198,
+      151667,
+      271,
+      151668,
+      271,
+      1249,
+      4538,
+      264,
+      1156,
+      4666,
+      5458,
+      1246,
+      264,
+      13940,
+      36769,
+      2326,
+      6887,
+      1667,
+      3070,
+      1049,
+      98585,
+      334,
+      37852,
+      11,
+      582,
+      646,
+      4227,
+      1526,
+      279,
+      24808,
+      323,
+      10339
+    ],
+    "digest": "bc4521801d6b2f44859a7c801fd26bd903a04d17d976a4575f14a1c57ae39898",
+    "reference": 279,
+    "candidate": 8580,
+    "reference_word": " the",
+    "candidate_word": " waiting",
+    "cells": {
+      "level0/level0": {
+        "winner": 279,
+        "lead": 0.017477035522460938,
+        "reference_score": 20.6722469329834,
+        "candidate_score": 20.654769897460938,
+        "delta": 0.017477035522460938,
+        "sha256": "70f5ad37c961e73438162f6269f89aa2160c51e14ef5e0a43ab239e08d13eea2"
+      },
+      "level0/level4": {
+        "winner": 8580,
+        "lead": 0.019876480102539062,
+        "reference_score": 20.552959442138672,
+        "candidate_score": 20.57283592224121,
+        "delta": -0.019876480102539062,
+        "sha256": "ac7d423fb99bd30c1646239a5c4edd50db2edebdb2fa8e07a663a9815db6f08b"
+      },
+      "level0/native": {
+        "winner": 279,
+        "lead": 0.017948150634765625,
+        "reference_score": 20.672395706176758,
+        "candidate_score": 20.654447555541992,
+        "delta": 0.017948150634765625,
+        "sha256": "cec5e6fb93dc8bd0ade8bcc95283881caa486a6cb0d7fcfaacb6467671fdc872"
+      },
+      "level4/level0": {
+        "winner": 8580,
+        "lead": 0.09397697448730469,
+        "reference_score": 20.660371780395508,
+        "candidate_score": 20.754348754882812,
+        "delta": -0.09397697448730469,
+        "sha256": "9a1eb876817c33ef95d9a5bb38eadb7e6894c52704d396c1efc0d20c2e626542"
+      },
+      "level4/level4": {
+        "winner": 8580,
+        "lead": 0.016492843627929688,
+        "reference_score": 20.59937858581543,
+        "candidate_score": 20.61587142944336,
+        "delta": -0.016492843627929688,
+        "sha256": "af37b5f0a947f48e71c8ce3fc22e8b6e62ed2572f9f0eb19683827645da7e860"
+      },
+      "level4/native": {
+        "winner": 8580,
+        "lead": 0.09399032592773438,
+        "reference_score": 20.660276412963867,
+        "candidate_score": 20.7542667388916,
+        "delta": -0.09399032592773438,
+        "sha256": "c67880878933e05de87050e1028695e3e2ea16345eb81f304178d60fb1a11c20"
+      },
+      "native/level0": {
+        "winner": 279,
+        "lead": 0.018251419067382812,
+        "reference_score": 20.673025131225586,
+        "candidate_score": 20.654773712158203,
+        "delta": 0.018251419067382812,
+        "sha256": "e6d3e3dabb771695d4da86988753116911450f7a45f93083da189c52c31f01b4"
+      },
+      "native/level4": {
+        "winner": 279,
+        "lead": 0.05628013610839844,
+        "reference_score": 20.695589065551758,
+        "candidate_score": 20.63930892944336,
+        "delta": 0.05628013610839844,
+        "sha256": "555c53531431dba089eb38395704e13d94535763eb263d001b08bcfa8f5124c7"
+      },
+      "native/native": {
+        "winner": 279,
+        "lead": 0.017702102661132812,
+        "reference_score": 20.672178268432617,
+        "candidate_score": 20.654476165771484,
+        "delta": 0.017702102661132812,
+        "sha256": "8cc3d147e547355e38120b9d95a9451ef323badd683e9cdbc95775e4c916c7d7"
+      }
+    },
+    "rebuilt": {
+      "level0": {
+        "winner": 279,
+        "lead": 0.017486572265625,
+        "reference_score": 20.672252655029297,
+        "candidate_score": 20.654766082763672,
+        "delta": 0.017486572265625,
+        "sha256": "5f0c7af14e68637edde7e0a4643f9f97a2f9d568c17a6567042e69b32ace56df"
+      },
+      "level4": {
+        "winner": 8580,
+        "lead": 0.2137317657470703,
+        "reference_score": 20.51822280883789,
+        "candidate_score": 20.73195457458496,
+        "delta": -0.2137317657470703,
+        "sha256": "aa3822798578b29c989b9de64fa237ac73a38669308efffd28f0c68be583084a"
+      },
+      "native": {
+        "winner": 279,
+        "lead": 0.017637252807617188,
+        "reference_score": 20.67200469970703,
+        "candidate_score": 20.654367446899414,
+        "delta": 0.017637252807617188,
+        "sha256": "d6b14cb36bea2933634faf0362e6eb61e6fd26b4389d81433b2341a7f3a120db"
+      }
+    }
+  },
+  "total": {
+    "steps": 1479,
+    "matched": 1479,
+    "fast": 16,
+    "native": 1,
+    "sequences": 8,
+    "exact": 8,
+    "early_stop": 1,
+    "checks": 2
+  }
+}

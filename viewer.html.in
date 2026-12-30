@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline'">
+<title>EdgeForge AI v1.4 · Cached generation</title>
+<style>
+:root{color-scheme:light;--ink:#132e38;--sea:#006f61;--line:#d1dedb;--ash:#475f68;--mint:#9ff1cf;--sun:#ffbd70}
+*{box-sizing:border-box}body{margin:0;background:#f1f5f2;font:16px/1.55 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}main,header>div,footer{max-width:1050px;margin:auto;padding:0 25px}header{background:#102f39;color:white;padding:26px 0 31px}.brand,.row,.heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}.brand{padding-bottom:20px;border-bottom:1px solid #43626b;font-size:14px}.brand strong{display:flex;align-items:center;gap:10px;font-size:16px}.symbol{display:flex;align-items:flex-end;gap:3px;height:21px;transform:skew(-20deg);margin-left:4px}.symbol i{width:6px;background:var(--mint);height:100%}.symbol i:first-child{height:50%}.symbol i:last-child{height:75%;background:var(--sun)}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,5.6vw,54px);letter-spacing:-.05em;line-height:1.07;margin:28px 0 14px}header p{max-width:770px;color:#e1eeed;font-size:17px}.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:25px}.stats div{border-top:1px solid #43626b;padding-top:10px}.stats b{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.04em;color:var(--mint);display:block}.stats span{font-size:14px;color:#dcecfa}main{padding-top:22px}.panel{border-radius:16px;background:white;padding:25px;margin-bottom:19px;border:1px solid var(--line);min-width:0}
+section p,details p{margin-top:11px;color:var(--ash)}.kicker{color:var(--sea);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px}h2{font-size:clamp(23px,3vw,29px);line-height:1.15;letter-spacing:-.03em}h3{font-size:17px}strong,b{font-weight:700}.sub{font-size:14px;color:var(--ash)}table{border-collapse:collapse;width:100%;font-size:14px;margin-top:14px}th,td{padding:10px 6px;text-align:right;border-bottom:1px solid var(--line)}th:first-child{text-align:left;padding-left:0}th:last-child,td:last-child{padding-right:0}thead th{font-size:12px;color:var(--ash);font-weight:600}td:last-child{color:var(--sea);font-weight:700}td{white-space:nowrap}tr.selected{background:#e3f6ef}label{font-size:13px;font-weight:650;display:block;min-width:0}select{font:inherit;font-size:14px;margin-top:4px;display:block;max-width:100%;padding:9px;color:var(--ink);border:1px solid #94b0b0;border-radius:7px;background:white}select:focus-visible,summary:focus-visible{outline:3px solid #d5842c;outline-offset:3px}.columns{display:grid;grid-template-columns:1.06fr 1fr;gap:18px;align-items:start}.columns>*{min-width:0}.inset{background:#f2f6f5;padding:19px;border-radius:11px}.bar{background:#dce6e3;height:12px;border-radius:4px;overflow:hidden;margin-top:6px}.bar i{display:block;background:var(--sea);height:100%}.bar:first-of-type i{background:#69818c}.measure{margin-top:14px;font-size:14px}.big{font-size:24px;font-weight:760;letter-spacing:-.035em;margin-top:8px}.measure .bar i{background:#708997}.measure+.measure .bar i{background:var(--sea)}.tip{padding:13px 16px;background:#fff5e6;color:#674519;border-left:3px solid #eba443;margin:15px 0 0;font-size:14px}.ledger{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:14px;margin-top:17px}.ledger select{width:100%}.stack{margin-top:16px}.case{margin-top:15px}.case code,code{word-break:break-all;display:block;font-size:12px;line-height:1.5;color:var(--ash)}.case p{font-size:14px}.mark{display:inline-block;color:var(--sea);font-size:13px;font-weight:700}summary{font-weight:700;cursor:pointer}footer{padding-bottom:35px;color:var(--ash);font-size:13px}noscript p{margin:12px 0}details{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:800px){.columns{grid-template-columns:1fr}.ledger{grid-template-columns:1fr 1fr}.ledger label:last-child{grid-column:1/-1}.stats{gap:11px}.panel{padding:19px}}
+@media(max-width:550px){main,header>div,footer{padding-left:13px;padding-right:13px}header{padding-top:16px}main{padding-top:12px}header p,section p{font-size:15px}.stats{grid-template-columns:1fr 1fr}.stats div:first-child{grid-column:1/-1}.stats b{font-size:27px}.stats span{font-size:13px}.panel{padding:15px;margin-bottom:12px;border-radius:12px}.inset{padding:13px}td,th{padding:9px 3px}table{font-size:12px}thead th{font-size:11px}tbody th{overflow-wrap:anywhere}.heading{gap:10px}.ledger{gap:8px;grid-template-columns:1fr}.ledger label:last-child{grid-column:auto}.brand{gap:6px}.brand span{font-size:12px}.big{font-size:20px}}
+@media print{.panel{break-inside:avoid}.ledger,select{display:none}body{background:white}*{print-color-adjust:exact}}
+#matrix td{text-align:center;padding:12px 4px;white-space:normal;font-size:17px;line-height:1.3;font-weight:750}
+#matrix thead th{text-align:center}#matrix thead th:first-child{text-align:left}#matrix small{display:block;font-weight:450;font-size:12px;margin-top:3px}
+#matrix .good{background:#daf4e9;color:#064d45}#matrix .changed{background:#fff1e0;color:#884116}
+#matrix td{border:2px solid white;border-radius:6px}#matrix tbody th{width:23%}
+#matrix .good,#matrix .changed{font-variant-numeric:tabular-nums}
+.strip{display:grid;grid-template-columns:repeat(48,1fr);gap:2px;margin-top:11px}
+.strip span{height:12px;background:#b7dbcf;border-radius:1px}.strip .diff{background:#b6460e}.strip .empty{background:#e5ebe9}
+.muted{color:var(--ash)}.minor{font-size:13px}.answer{font:14px/1.6 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;background:#eff4f2;padding:13px;border-radius:8px}
+label.wide,select{width:100%}#matrix{table-layout:fixed}td.loss{color:#904014}#cache{margin-top:14px}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+@media(max-width:520px){#matrix td{font-size:16px}.tabs{display:block}.tabs label{margin-bottom:10px}h1{font-size:32px}.strip{gap:1px}}
+</style></head><body>
+<header><div><div class="brand"><strong><span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span>EdgeForge AI &nbsp; / &nbsp; v1.4</strong><span>Rohan Dhar &nbsp; · &nbsp; CPU inference study</span></div>
+<h1>When a token retry fails</h1>
+<p>Qwen3 chose “waiting” where the reference chose “the.” Raising precision for just that token didn’t fix it. The earlier calculations stored in the model’s memory mattered too.</p>
+<div class="stats"><div><b>8 / 8</b><span>Guarded runs matching the reference</span></div><div><b>16 → 1</b><span>Token differences before rechecks, level 4 → native</span></div><div><b>2 / 1,479</b><span>Positions rechecked in live generation</span></div></div></div></header>
+<main>
+<section class="panel"><div class="kicker">01 &nbsp; / &nbsp; The cache experiment</div><h2>Same words so far, different next token</h2>
+<div class="columns stack"><div>
+<p style="margin-top:0">At each step the model stores earlier calculations as keys and values. To isolate their effect, two sessions read the same token IDs. We swapped the stored keys and values, then repeated only the current step.</p>
+<p>For Qwen3 at position 28, both sessions had seen the same prompt and generated the same 27 tokens. Only the combination of a level-0 cache and level-0 calculation chose token 279. Rebuilding the complete prefix at level 0 also chose 279.</p>
+<p class="tip">This example occurred on ONNX Runtime 1.32.0. The same prompt on 1.27.0 showed no difference in the 32 positions tested. This comparison alone cannot establish a runtime regression.</p></div>
+<div class="inset"><label class="wide" id="choose" hidden>Inspect a recorded disagreement<select id="event"></select></label>
+<div id="cache" aria-live="polite"><h3>Qwen3-0.6B · Position 28</h3>
+<table id="matrix"><thead><tr><th>Cache</th><th>Step 0</th><th>Step 4</th></tr></thead><tbody><tr><th>Level 0</th><td class="good">279<small>+0.01748</small></td><td class="changed">8580<small>−0.01988</small></td></tr><tr><th>Level 4</th><td class="changed">8580<small>−0.09398</small></td><td class="changed">8580<small>−0.01649</small></td></tr></tbody></table></div>
+<p class="minor">Each cell shows the winning token ID and the reference token’s score minus the level-4 token’s score. Green marks a reference match. The column is the precision setting used for the current step.</p></div></div>
+</section>
+<section class="panel"><div class="kicker">02 &nbsp; / &nbsp; Longer replies</div><h2>One close call changed the output</h2>
+<p>Four models answered a CPU scheduling question and wrote a short story. The first comparison kept prior tokens identical. Then each guarded run generated its own tokens, with no reference answers supplied. All eight matched level 0 up to the stop token or the 192-token limit.</p>
+<table><thead><tr><th>Model</th><th>Steps</th><th>Level 4<br>differences</th><th>Native<br>differences</th><th>Guarded<br>matches</th></tr></thead><tbody>@@RESULTS@@</tbody></table>
+<div id="explore" hidden>
+<div class="tabs"><label>Model<select id="model"></select></label><label>Prompt<select id="task"><option value="library">Library story</option><option value="schedule">CPU scheduling</option></select></label></div>
+<div class="inset" aria-live="polite"><h3 id="trace"></h3><p id="prompt" class="sub"></p><div id="strips"></div><p class="minor">Each block represents one step. Orange marks a different winner with the same earlier tokens. Grey marks unused positions. Positions start at 1.</p>
+<details><summary>Inspect the guarded output</summary><p class="minor">Unedited model output, possibly cut off or factually incorrect. The experiment measures agreement.</p><div id="output" class="answer"></div></details></div></div>
+<noscript><p class="sub">Enable JavaScript to inspect all token positions and outputs.</p></noscript>
+</section>
+<section class="panel"><div class="kicker">03 &nbsp; / &nbsp; Verification cost</div><h2>Replaying the history can be expensive</h2>
+<p>If the leading two tokens were within 0.001 score units, the guard built an independent level-0 history. It corrected Qwen3 at step 127 and kept the Qwen2.5 token at step 115. The optional bulk method reread all prior tokens at once.</p>
+<table><thead><tr><th>Model</th><th>Token ID<br>before → after</th><th>Replay</th><th>Bulk</th></tr></thead><tbody>@@CHECKS@@</tbody></table>
+<p class="sub">Both bulk runs picked the same tokens as incremental replay but had slightly different score gaps. Each time is one cold check, including loading the verifier. Other evaluation workers were active. These times illustrate the cost of a check and cannot establish a speedup.</p></section>
+<section class="panel"><div class="kicker">04 &nbsp; / &nbsp; CPU profile</div><h2>Processing a prompt and generating tokens</h2>
+<p>Timing compares the earlier two-part graph with the C++ extension. The first stage reads the entire prompt. Each later call uses a cache to generate one token. Positive savings mean less time.</p>
+@@PERF@@
+<p class="sub">Each model had four matched runs across two prompts, with 16 cached steps per run. Timing excludes initialization, tokenization and verification. The final column is the share of summed operator durations attributed to MatMulNBits in a separate profiled run. Profiling adds overhead.</p>
+<details><summary>Scope and reproducibility</summary>
+<p>Native C++ and the previous graph matched at all 1,479 aligned positions on both full score fingerprints and newly written key/value data. Seven responses reached the cap. One ended at 135 tokens. Output agreement does not measure correctness.</p>
+<p>The standalone cache experiment uses the full output graph. It covers two SmolLM2 exports for 192 positions each and Qwen3 for 32 on both runtime versions. Qwen3’s short window was chosen after finding a mismatch. Results are diagnostic and do not estimate how often this happens on other prompts.</p>
+<p>Recompute the saved tables with <b>python -S audit.py</b>. The source package includes original prompts, per-step evidence, the C++ extension, tests and reproduction instructions.</p></details>
+</section></main>
+<footer>AMD EPYC 9V74 &nbsp; · &nbsp; Linux x86-64 &nbsp; · &nbsp; ONNX Runtime CPU &nbsp; · &nbsp; Two intra-op threads<br>Rohan Dhar with ChatGPT and Codex assistance · Independent study · Works offline</footer>
+<script id="record" type="application/json">@@JSON@@</script>
+<script>
+const $=id=>document.getElementById(id),d=JSON.parse($('record').textContent);
+const events=d.cross.slice().sort((a,b)=>Number(b.model==='qwen')-Number(a.model==='qwen'));
+for(const [i,e] of events.entries())$('event').add(new Option(d.models[e.model].name+' · '+e.runtime+' · #'+e.position,i));
+function eventView(){
+ const e=events[Number($('event').value)];
+ const cell=k=>{let v=e.cells[k];return '<td class="'+(v.winner===e.reference?'good':'changed')+'">'+v.winner+'<small>'+(v.delta>=0?'+':'')+v.delta.toFixed(5)+'</small></td>'};
+ $('cache').innerHTML='<h3>Reference '+e.reference+' · Level 4 '+e.candidate+'</h3><table id="matrix"><thead><tr><th>Cache</th><th>Current 0</th><th>Current 4</th></tr></thead><tbody>'+[0,4].map(k=>'<tr><th>Level '+k+'</th>'+cell(k+'/0')+cell(k+'/4')+'</tr>').join('')+'</tbody></table>';
+}
+for(const [k,m] of Object.entries(d.models))$('model').add(new Option(m.name,k));
+function trace(){
+ const item=d.models[$('model').value].cases[$('task').value];
+ $('trace').textContent=item.length+' positions · '+item.checks.length+' rechecks';
+ $('prompt').textContent=item.prompt;
+ $('output').textContent=item.text;
+ $('strips').innerHTML=['level4','native'].map(m=>{
+ const positions=item.diffs[m],desc=positions.length?'Different at '+positions.join(', '):'No differences';
+ return '<div class="stack minor"><strong>'+(m==='level4'?'Level 4':'Native')+'</strong> · '+desc+'</div><div class="strip" aria-hidden="true">'+Array.from({length:192},(_,i)=>'<span title="Position '+(i+1)+'" class="'+(i>=item.length?'empty':positions.includes(i+1)?'diff':'')+'"></span>').join('')+'</div>';
+ }).join('');
+}
+$('event').onchange=eventView;$('model').onchange=$('task').onchange=trace;
+eventView();trace();$('choose').hidden=$('explore').hidden=false;
+</script></body></html>
