@@ -1,0 +1,666 @@
+{
+  "runtime": "1.27.0",
+  "cpu": "x86_64",
+  "rows": [
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 0,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 0,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 0,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 1,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 1,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 1,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 2,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 2,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 2,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 3,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 3,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 3,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 4,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.1338586807250977
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 4,
+      "peak": "inside",
+      "scores": [
+        1.0,
+        0.0
+      ],
+      "winner": 0
+    },
+    {
+      "bits": 4,
+      "block": 32,
+      "level": 4,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.1337890625
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 0,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 0,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 0,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 1,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 1,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 1,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 2,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 2,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 2,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 3,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 3,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 3,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 4,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.1338586807250977
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 4,
+      "peak": "inside",
+      "scores": [
+        1.0,
+        0.0
+      ],
+      "winner": 0
+    },
+    {
+      "bits": 4,
+      "block": 128,
+      "level": 4,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.1337890625
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 0,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 0,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 0,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 1,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 1,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 1,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 2,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 2,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 2,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 3,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 3,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 3,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 4,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.1338653564453125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 4,
+      "peak": "inside",
+      "scores": [
+        1.0,
+        0.0
+      ],
+      "winner": 0
+    },
+    {
+      "bits": 8,
+      "block": 32,
+      "level": 4,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.1328125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 0,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 0,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 0,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 1,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 1,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 1,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 2,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 2,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 2,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 3,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 3,
+      "peak": "inside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 3,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 4,
+      "peak": "none",
+      "scores": [
+        0.75,
+        1.1338653564453125
+      ],
+      "winner": 1
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 4,
+      "peak": "inside",
+      "scores": [
+        1.0,
+        0.0
+      ],
+      "winner": 0
+    },
+    {
+      "bits": 8,
+      "block": 128,
+      "level": 4,
+      "peak": "outside",
+      "scores": [
+        0.75,
+        1.1328125
+      ],
+      "winner": 1
+    }
+  ]
+}
