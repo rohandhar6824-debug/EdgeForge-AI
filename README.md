@@ -1,5 +1,19 @@
 # EdgeForge AI
 
+## Research branch · When a longer cache replay loses the reference token
+
+**Rohan Dhar** · CPU inference experiments with AI assistance
+
+On a SmolLM2-135M example, replaying 14 inputs recovered the reference token. Replaying 15 lost it. At 17 it returned. The [22-width sweep](cache_repair/window.csv) shows what changed across two ONNX Runtime versions.
+
+Across 24 runs with three models, the two precision settings disagreed on 51 of 1,984 decisions under identical input histories. A separate verifier matched all 24 reference replies. It was faster than direct level 0 on Qwen3 and slower on both SmolLM2 models. Timings are exploratory.
+
+[Study and reproduction steps](cache_repair/README.md) · [Raw records](cache_repair/results) · [Replication checklist](cache_repair/REPLICATION.md) · [Microsoft documentation PR #35124](https://github.com/microsoft/onnxruntime/pull/35124)
+
+The PR explains how cache reuse can affect comparisons. These runs use different inputs from [issue #29849](https://github.com/microsoft/onnxruntime/issues/29849). They do not establish a fix for the reported cases. External replication is welcome.
+
+## Earlier release · v1.5.0-rc.1
+
 **Why can retrying the last token still give a different answer?**
 
 A CPU inference experiment by Rohan Dhar, developed with ChatGPT and Codex assistance. Experimental release candidate v1.5.0-rc.1.
