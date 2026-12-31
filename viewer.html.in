@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline'">
-<title>EdgeForge AI v1.4 · Cached generation</title>
+<title>Quantivraxis AI v1.4 · Cached generation</title>
 <style>
 :root{color-scheme:light;--ink:#132e38;--sea:#006f61;--line:#d1dedb;--ash:#475f68;--mint:#9ff1cf;--sun:#ffbd70}
 *{box-sizing:border-box}body{margin:0;background:#f1f5f2;font:16px/1.55 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}main,header>div,footer{max-width:1050px;margin:auto;padding:0 25px}header{background:#102f39;color:white;padding:26px 0 31px}.brand,.row,.heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}.brand{padding-bottom:20px;border-bottom:1px solid #43626b;font-size:14px}.brand strong{display:flex;align-items:center;gap:10px;font-size:16px}.symbol{display:flex;align-items:flex-end;gap:3px;height:21px;transform:skew(-20deg);margin-left:4px}.symbol i{width:6px;background:var(--mint);height:100%}.symbol i:first-child{height:50%}.symbol i:last-child{height:75%;background:var(--sun)}h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,5.6vw,54px);letter-spacing:-.05em;line-height:1.07;margin:28px 0 14px}header p{max-width:770px;color:#e1eeed;font-size:17px}.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:25px}.stats div{border-top:1px solid #43626b;padding-top:10px}.stats b{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.04em;color:var(--mint);display:block}.stats span{font-size:14px;color:#dcecfa}main{padding-top:22px}.panel{border-radius:16px;background:white;padding:25px;margin-bottom:19px;border:1px solid var(--line);min-width:0}
@@ -19,7 +19,7 @@ section p,details p{margin-top:11px;color:var(--ash)}.kicker{color:var(--sea);fo
 label.wide,select{width:100%}#matrix{table-layout:fixed}td.loss{color:#904014}#cache{margin-top:14px}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
 @media(max-width:520px){#matrix td{font-size:16px}.tabs{display:block}.tabs label{margin-bottom:10px}h1{font-size:32px}.strip{gap:1px}}
 </style></head><body>
-<header><div><div class="brand"><strong><span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span>EdgeForge AI &nbsp; / &nbsp; v1.4</strong><span>Rohan Dhar &nbsp; · &nbsp; CPU inference study</span></div>
+<header><div><div class="brand"><strong><span class="symbol" aria-hidden="true"><i></i><i></i><i></i></span>Quantivraxis AI &nbsp; / &nbsp; v1.4</strong><span>Rohan Dhar &nbsp; · &nbsp; CPU inference study</span></div>
 <h1>When a token retry fails</h1>
 <p>Qwen3 chose “waiting” where the reference chose “the.” Raising precision for just that token didn’t fix it. The earlier calculations stored in the model’s memory mattered too.</p>
 <div class="stats"><div><b>8 / 8</b><span>Guarded runs matching the reference</span></div><div><b>16 → 1</b><span>Token differences before rechecks, level 4 → native</span></div><div><b>2 / 1,479</b><span>Positions rechecked in live generation</span></div></div></div></header>
