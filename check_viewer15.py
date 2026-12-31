@@ -9,7 +9,7 @@ from audit15 import build
 from protocol import MODELS
 
 d, _ = build()
-url = Path("EdgeForge-v1.5-Report.html").resolve().as_uri()
+url = Path("Quantivraxis-v1.5-Report.html").resolve().as_uri()
 with sync_playwright() as api:
     browser = api.chromium.launch(
         executable_path=os.getenv("CHROMIUM_PATH"), headless=True
