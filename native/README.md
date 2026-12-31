@@ -7,7 +7,7 @@ python -S build.py
 python -S build.py --scalar
 ```
 
-The shared object registers two float32 CPU operators in domain ai.edgeforge, version 1. The loader uses the ONNX Runtime API table supplied by the running process. This avoids linking a second copy of the runtime. Version 1.32.0 is pinned. The release includes source code only.
+The shared object registers two float32 CPU operators in domain ai.quantivraxis, version 1. The loader uses the ONNX Runtime API table supplied by the running process. This avoids linking a second copy of the runtime. Version 1.32.0 is pinned. The release includes source code only.
 
 ## PackParts
 
