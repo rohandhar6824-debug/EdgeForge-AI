@@ -20,7 +20,7 @@ python -S audit.py
 python -S upstream/verify.py
 ```
 
-Open [EdgeForge-v1.5-Report.html](EdgeForge-v1.5-Report.html) locally to inspect every disagreement and the per-model timings. The report works offline. Rebuild the tables and report with `python -S audit15.py --out .` and `python -S report15.py`. The release archive includes SHA256SUMS.txt for checking the original files with `sha256sum --quiet -c SHA256SUMS.txt` on Linux.
+Open [Quantivraxis-v1.5-Report.html](Quantivraxis-v1.5-Report.html) locally to inspect every disagreement and the per-model timings. The report works offline. Rebuild the tables and report with `python -S audit15.py --out .` and `python -S report15.py`. The release archive includes SHA256SUMS.txt for checking the original files with `sha256sum --quiet -c SHA256SUMS.txt` on Linux.
 
 ## Reproduce the smallest example
 
