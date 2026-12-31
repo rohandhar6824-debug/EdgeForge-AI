@@ -1,4 +1,4 @@
-// EdgeForge AI. CPU custom ops for the two-part MatMulNBits graph.
+// Quantivraxis AI. CPU custom ops for the two-part MatMulNBits graph.
 // Both kernels keep the original float32 arithmetic and leading-axis layout.
 #include "onnxruntime_c_api.h"
 #include <algorithm>
@@ -6,7 +6,7 @@
 #include <cstdint>
 #include <limits>
 #include <new>
-#if defined(__x86_64__) && !defined(EDGEFORGE_SCALAR)
+#if defined(__x86_64__) && !defined(QUANTIVRAXIS_SCALAR)
 #include <immintrin.h>
 #define EDGE_AVX 1
 #endif
@@ -156,7 +156,7 @@ struct Domain {
   OrtCustomOpDomain* domain = nullptr;
   bool built = false;
   explicit Domain(const OrtApi* a) : api(a) {
-    OrtStatus* e = api->CreateCustomOpDomain("ai.edgeforge", &domain);
+    OrtStatus* e = api->CreateCustomOpDomain("ai.quantivraxis", &domain);
     if (!e) e = api->CustomOpDomain_Add(domain, &pack);
     if (!e) e = api->CustomOpDomain_Add(domain, &sum);
     if (e) api->ReleaseStatus(e);
@@ -166,7 +166,7 @@ struct Domain {
 };
 }  // namespace
 
-extern "C" const char* EdgeForgeBackend() {
+extern "C" const char* QuantivraxisBackend() {
   return implementation() == split_scalar ? "scalar" : "avx2";
 }
 extern "C" OrtStatus* ORT_API_CALL RegisterCustomOps(OrtSessionOptions* opts,
@@ -175,6 +175,6 @@ extern "C" OrtStatus* ORT_API_CALL RegisterCustomOps(OrtSessionOptions* opts,
   if (!api) return base->GetApi(1)->CreateStatus(ORT_FAIL,"requires ONNX Runtime API 32");
   static Domain state(api);
   if (!state.built || state.api != api)
-    return api->CreateStatus(ORT_FAIL,"cannot register EdgeForge operators");
+    return api->CreateStatus(ORT_FAIL,"cannot register Quantivraxis operators");
   return api->AddCustomOpDomain(opts, state.domain);
 }
