@@ -20,7 +20,7 @@ python -S audit.py
 python -S upstream/verify.py
 ```
 
-Open [Quantivraxis-v1.5-Report.html](Quantivraxis-v1.5-Report.html) locally to inspect every disagreement and the per-model timings. The report works offline. Rebuild the tables and report with `python -S audit15.py --out .` and `python -S report15.py`. The release archive includes SHA256SUMS.txt for checking the original files with `sha256sum --quiet -c SHA256SUMS.txt` on Linux.
+Open [Quantivraxis-v1.5-Report.html](Quantivraxis-v1.5-Report.html) locally to inspect every disagreement and the per-model timings. The report works offline. Rebuild the tables and report with `python -S audit15.py --out .` and `python -S report15.py`. The previous release checksum manifest was withdrawn after the rebrand because it no longer matched the modified files. Regenerate and publish a fresh SHA-256 manifest for any new release.
 
 ## Reproduce the smallest example
 
