@@ -8,7 +8,7 @@ from playwright.sync_api import sync_playwright
 from audit import build
 
 data = build()
-url = Path("EdgeForge-v1.4-Report.html").resolve().as_uri()
+url = Path("Quantivraxis-v1.4-Report.html").resolve().as_uri()
 with sync_playwright() as api:
     browser = api.chromium.launch(
         executable_path=os.getenv("CHROMIUM_PATH"), headless=True
