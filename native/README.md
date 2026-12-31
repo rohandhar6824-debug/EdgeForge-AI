@@ -1,4 +1,4 @@
-# EdgeForge CPU extension
+# Quantivraxis CPU extension
 
 Compile from the project root with Python 3.12, Linux and a C++17 compiler.
 
