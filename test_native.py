@@ -19,7 +19,7 @@ SCALAR = LIB.with_name("libparts_scalar.so")
 def part_session(op, rank, block=None, lib=LIB):
     attrs = {} if block is None else {"block": block}
     graph = h.make_graph(
-        [h.make_node(op, ["x"], ["y"], domain="ai.edgeforge", **attrs)],
+        [h.make_node(op, ["x"], ["y"], domain="ai.quantivraxis", **attrs)],
         "parts",
         [h.make_tensor_value_info("x", T.FLOAT, [None] * rank)],
         [h.make_tensor_value_info("y", T.FLOAT, [None] * rank)],
@@ -27,7 +27,7 @@ def part_session(op, rank, block=None, lib=LIB):
     m = h.make_model(
         graph,
         ir_version=10,
-        opset_imports=[h.make_opsetid("", 21), h.make_opsetid("ai.edgeforge", 1)],
+        opset_imports=[h.make_opsetid("", 21), h.make_opsetid("ai.quantivraxis", 1)],
     )
     o = register(opt(), lib)
     o.log_severity_level = 4
