@@ -1,4 +1,4 @@
-# EdgeWeave AI
+# Quantivraxis AI
 
 **Why can retrying the last token still give a different answer?**
 
@@ -24,7 +24,7 @@ Open [EdgeForge-v1.5-Report.html](EdgeForge-v1.5-Report.html) locally to inspect
 
 ## Reproduce the smallest example
 
-The same prompt gives two consecutive examples on SmolLM2-135M. The demo computes every token from the weights. It uses stock CPU operators and only needs one model. No compiled EdgeForge extension is required for this demo.
+The same prompt gives two consecutive examples on SmolLM2-135M. The demo computes every token from the weights. It uses stock CPU operators and only needs one model. No compiled Quantivraxis extension is required for this demo.
 
 Use Linux x86-64 or WSL 2, Python 3.12 and libseccomp.so.2. Setup requires network access. The launcher blocks socket creation and connection during inference. Allow room for the pinned packages, model and locally prepared weights.
 
@@ -47,7 +47,7 @@ The numbers are vocabulary IDs. At step 16 the last-step retry still chose 13156
 
 The level-0 and level-4 settings refer to the ONNX Runtime MatMulNBits accuracy level. Quantized weights remain in place. The [native extension](native/parts.cc) splits each activation block into a rounded part and a residual, runs the existing matrix multiplication on the packed parts, then sums their outputs. The rewrite targets the specific bias-free operations in the pinned models. It can increase computation. The [earlier study](V1.4.md) reports costs for prompt processing and decoding separately.
 
-| New sample | Decisions | Level 4 differences | EdgeForge C++ differences | Cached replies matching the reference |
+| New sample | Decisions | Level 4 differences | Quantivraxis C++ differences | Cached replies matching the reference |
 |---|---:|---:|---:|---:|
 | Qwen3-0.6B | 192 | 3 | 0 | 6 of 6 |
 | SmolLM2-135M | 192 | 8 | 0 | 6 of 6 |
