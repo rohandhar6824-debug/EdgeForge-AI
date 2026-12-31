@@ -24,7 +24,7 @@ def build(scalar=False):
     cmd = [
         os.getenv("CXX", "g++"),
         *FLAGS,
-        *(["-DEDGEFORGE_SCALAR"] if scalar else []),
+        *(["-DQUANTIVRAXIS_SCALAR"] if scalar else []),
         "parts.cc",
         "-o",
         dst + ".tmp",
