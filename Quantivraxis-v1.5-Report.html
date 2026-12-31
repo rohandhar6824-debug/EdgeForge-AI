@@ -32,7 +32,7 @@ details{margin-top:16px}summary{color:var(--sea);font-weight:bold;cursor:pointer
 <h1>When should a model replay its earlier tokens?</h1>
 <p>On four quantized language models, we compared the next token after the same history. Then we timed two ways to check a decision again.</p>
 <div class="kpi">
-<div><b>15 → 0</b>Differences from the reference across 768 decisions, level 4 to EdgeForge</div>
+<div><b>15 → 0</b>Differences from the reference across 768 decisions, level 4 to Quantivraxis</div>
 <div><b>24 / 24</b>New replies matching the reference through 32 tokens</div>
 <div><b>44.8%</b>Less total verifier time with forced repeat checks</div>
 </div></div></header>
@@ -40,7 +40,7 @@ details{margin-top:16px}summary{color:var(--sea);font-weight:bold;cursor:pointer
 <section>
 <div class="tag">01 &nbsp; / &nbsp; Six new prompts per model</div>
 <h2>Which decisions changed?</h2>
-<p>Each model made 192 decisions in the comparison. Level 0 is the incremental reference. Level 4 and the EdgeForge C++ implementation each built their own cache from the same sequence of token IDs.</p>
+<p>Each model made 192 decisions in the comparison. Level 0 is the incremental reference. Level 4 and the Quantivraxis C++ implementation each built their own cache from the same sequence of token IDs.</p>
 <table><thead><tr><th scope="col">Model</th><th scope="col">Level 4<br>differences</th><th scope="col">C++<br>differences</th><th scope="col">Forced check<br>time saved</th></tr></thead><tbody><tr><th scope="row">Qwen3-0.6B</th><td>3</td><td>0</td><td>32.9%</td></tr>
 <tr><th scope="row">SmolLM2-135M</th><td>8</td><td>0</td><td>61.1%</td></tr>
 <tr><th scope="row">SmolLM2-360M</th><td>4</td><td>0</td><td>61.5%</td></tr>
