@@ -17,7 +17,7 @@ jobs:
           python -S report.py
           python -S audit15.py --out .
           python -S report15.py
-          git diff --exit-code -- summary.json inference.csv EdgeForge-v1.4-Report.html results15.json latency.csv EdgeForge-v1.5-Report.html
+          git diff --exit-code -- summary.json inference.csv Quantivraxis-v1.4-Report.html results15.json latency.csv Quantivraxis-v1.5-Report.html
       - run: |
           python -m pip install -r requirements.txt
           python -S build.py
