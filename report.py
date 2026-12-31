@@ -61,4 +61,4 @@ for k, v in dict(
     JSON=json.dumps(d, separators=(",", ":"), allow_nan=False).replace("<", "\\u003c"),
 ).items():
     s = s.replace("@@" + k + "@@", v)
-Path("EdgeForge-v1.4-Report.html").write_text(s, encoding="utf8")
+Path("Quantivraxis-v1.4-Report.html").write_text(s, encoding="utf8")
