@@ -64,7 +64,7 @@ def generate():
     for label, value in labels.items():
         html = html.replace("@@" + label + "@@", value)
     require("@@" not in html, "template error")
-    Path("EdgeForge-v1.5-Report.html").write_text(html, encoding="utf8")
+    Path("Quantivraxis-v1.5-Report.html").write_text(html, encoding="utf8")
 
 
 if __name__ == "__main__":
