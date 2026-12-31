@@ -1,4 +1,4 @@
-# EdgeForge AI v1.5.0-rc.1
+# Quantivraxis AI v1.5.0-rc.1
 
 Experimental CPU inference release for Python 3.12 and Linux x86-64.
 
