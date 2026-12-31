@@ -52,9 +52,9 @@ def revise(m, variant):
         const("ef9_one", 1, np.float32)
 
     if variant == "native":
-        if any(v.domain == "ai.edgeforge" for v in m.opset_import):
+        if any(v.domain == "ai.quantivraxis" for v in m.opset_import):
             raise ValueError("domain collision")
-        m.opset_import.append(h.make_opsetid("ai.edgeforge", 1))
+        m.opset_import.append(h.make_opsetid("ai.quantivraxis", 1))
 
     def split(x, block, p):
         shape = add("Shape", [x], p + "shape")
@@ -83,7 +83,7 @@ def revise(m, variant):
             if block not in (32, 128):
                 raise ValueError("unverified block size")
             packed = add(
-                "PackParts", [x], p + "pair", domain="ai.edgeforge", block=block
+                "PackParts", [x], p + "pair", domain="ai.quantivraxis", block=block
             )
             inputs[x, block] = packed
             return packed
@@ -125,7 +125,7 @@ def revise(m, variant):
         n.output[0] = p + "stack"
         nodes.append(n)
         if variant == "native":
-            add("SumParts", [n.output[0]], output, domain="ai.edgeforge")
+            add("SumParts", [n.output[0]], output, domain="ai.quantivraxis")
             continue
         outputs = [p + "hi", p + "lo"]
         if variant == "third":
