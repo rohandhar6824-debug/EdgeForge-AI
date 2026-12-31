@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline';style-src 'unsafe-inline'">
-<title>EdgeForge AI · Measuring CPU token rechecks</title>
+<title>Quantivraxis AI · Measuring CPU token rechecks</title>
 <style>
 :root{--ink:#132e38;--muted:#44606a;--mint:#9ff1cf;--sea:#006953;--line:#d2dfdc;--rust:#983e13;--sand:#ffbd70}
 *{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,sans-serif;color:var(--ink);background:#f2f6f4;font-variant-numeric:tabular-nums}
@@ -28,7 +28,7 @@ details{margin-top:16px}summary{color:var(--sea);font-weight:bold;cursor:pointer
 @media print{section{break-inside:avoid}body{background:white}*{print-color-adjust:exact}}
 </style></head>
 <body><header><div class="wrap">
-<div class="top"><span>EdgeForge AI &nbsp; / &nbsp; v1.5</span><small>Rohan Dhar &nbsp; · &nbsp; CPU inference study</small></div>
+<div class="top"><span>Quantivraxis AI &nbsp; / &nbsp; v1.5</span><small>Rohan Dhar &nbsp; · &nbsp; CPU inference study</small></div>
 <h1>When should a model replay its earlier tokens?</h1>
 <p>On four quantized language models, we compared the next token after the same history. Then we timed two ways to check a decision again.</p>
 <div class="kpi">
