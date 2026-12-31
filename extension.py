@@ -15,5 +15,5 @@ def register(opts, library=LIB):
 
 def backend(library=LIB):
     lib = ctypes.CDLL(str(library))
-    lib.EdgeForgeBackend.restype = ctypes.c_char_p
-    return lib.EdgeForgeBackend().decode("ascii")
+    lib.QuantivraxisBackend.restype = ctypes.c_char_p
+    return lib.QuantivraxisBackend().decode("ascii")
