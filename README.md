@@ -1,4 +1,4 @@
-# EdgeForge AI
+# EdgeWeave AI
 
 **Why can retrying the last token still give a different answer?**
 
