@@ -1,0 +1,33 @@
+{
+  "version": "1.31.1",
+  "base": "6af1a932e2286d5c58166085d24c68783033edee",
+  "patch_sha256": "b48176ef523ba8044e678fbcfe25d98766b6796052635d5971d11b2a2c8d8120",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "objects": [
+    {
+      "object": "sgemm.cpp.o",
+      "source_sha256": "69b0601ca49220bf7735f1a38d0508333cdad5f17160f68a2e973255fecb8755",
+      "object_sha256": "d647c487d8d2d203ef81b8b8e2beecda2e38ccbb583081bdfe62d01a6f9be26b"
+    },
+    {
+      "object": "q4_dq.cpp.o",
+      "source_sha256": "011eb6522cbf22696964890fafa50dda856efd43ea9e6dbdd9922b640ccb198f",
+      "object_sha256": "31d2415161192a6009ad3b6b6ebd2ce591b405aa0bdf4ef468fe4eaf26ff3380"
+    },
+    {
+      "object": "SgemmKernelFma3.S.o",
+      "source_sha256": "bb8c57cad9ba807c4b2a2d47e8723f8e4f91801548384de72978c15e4011377b",
+      "object_sha256": "08481e5002b0a630d393126dae5f7eb6bdc03dd3acc51df4b045173db1fb8aa3"
+    },
+    {
+      "object": "matmul_nbits.cc.o",
+      "source_sha256": "0887c7600f21b5f7adc62a1e50bd68cd0c3d0f9466e31a647630d23abd8cc90c",
+      "object_sha256": "4de8f89261a09d4f7e74c0384c412d263ccb645eb9aafa974cc3961fa2e723ef"
+    },
+    {
+      "object": "test_blockq4.cpp.o",
+      "source_sha256": "18e4a85e9aa61bfbb9fd8b8e4b65f28b0bc605a3b2dac324c441c1270a30eefc",
+      "object_sha256": "8786bf599a3687b83088f80a0d395b4df8ad82dcf995a009c1e679ac4667a705"
+    }
+  ]
+}

@@ -1,5 +1,11 @@
 # Quantivraxis AI
 
+**Latest W8 CPU results** · [V5 patches and benchmarks](benchmarks/w8/v5/README.md) for [ONNX Runtime #34150](https://github.com/microsoft/onnxruntime/issues/34150) · [Earlier V4 panel experiment](benchmarks/w8/v4/README.md)
+
+The CPU can spend more time unpacking 8-bit weights than it saves by storing them compactly. V5 uses weights as it unpacks them for a single row. For larger supported inputs, it unpacks a small tile at a time and reuses the same workspace.
+
+On Linux with an AMD EPYC 9V74, V5 matched the original 8-bit operator’s output hashes and reduced median time in all 24 tested configurations. Dense FP32 was still faster in 16 of 24. Testing on the reported Windows Intel Core i5-9400F is pending. These are operator benchmarks on a development build.
+
 **Native CPU benchmarks** · [Quantivraxis AI 3.0](benchmarks/w8/v3/README.md) compares two ONNX Runtime builds on Linux. The [reproduction guide](benchmarks/w8/v3/REPRODUCE.md) includes an offline audit and instructions for running the experiment.
 
 **Windows x64** · [Run the W8 tests](benchmarks/w8/windows/README.md) for [ONNX Runtime #34150](https://github.com/microsoft/onnxruntime/issues/34150). The test records the actual processor and compares the output with the stock CPU operator at both precision levels.

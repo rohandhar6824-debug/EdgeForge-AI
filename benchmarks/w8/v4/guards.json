@@ -1,0 +1,4828 @@
+{
+  "v3": {
+    "library": "71ce02655e3e577a9ebc96cec5c9ab90d5d9283093bc80797392527ebd9264d3",
+    "cases": [
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "df380fc61d304dda03f4fb343cce4477eee502970c3e169100667dd5bd33fea2",
+        "records": [
+          {
+            "hash": "09ef95b291424b76471f5b2b6cb5b14b6cd5d88ab9f5af09dc583de8989d2ea6",
+            "scaled_error": 2.252279233341068e-08
+          },
+          {
+            "hash": "33446485c5506f03ffd337c625e158b8647885b043d0181369cd93a8fbb9b701",
+            "scaled_error": 1.8713249735706434e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b7d2b44f0b98510dad91362047f9805c90e8b2cf9fe19759b9c61923ac6eb6cd",
+        "records": [
+          {
+            "hash": "a822afb1d353d296a60d99283d9cdc72f6a9a7a7aaba3706358877cfaec9ed62",
+            "scaled_error": 3.6004488795893e-08
+          },
+          {
+            "hash": "ab777a1ab8598bee3a869bce00858a2b3ff97c9139a8907dee24c0a213ccc8ca",
+            "scaled_error": 4.382950159883891e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "ecb03794a84ef2bee006ee91581401c8b6bae3f080c7fa1df56f884c05858009",
+        "records": [
+          {
+            "hash": "6dd19ecfb00894eed89e7a602fde25b9b4e0fcb190eeea338c41a4a6143dea10",
+            "scaled_error": 1.0777160458067505e-07
+          },
+          {
+            "hash": "59e1191aadd6545e6b82bf4251fd7f73795149d87df4e698db39c4b953a1aac1",
+            "scaled_error": 2.4694974946400945e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b2c7afbe076a910c52fd5af0b2d4d9450cd3779401cca09fdb940dd5348770ff",
+        "records": [
+          {
+            "hash": "51b6cde709812e12c5774d8a4d6662a42933fed28b239d12af3b1ceffc8717a9",
+            "scaled_error": 1.630750344996898e-07
+          },
+          {
+            "hash": "3e7fbde154e7d947c10182e8331a75f6fd7807fc2b57c1261392af3b6d4a2700",
+            "scaled_error": 9.486795122357733e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "8b14aa493c1d4711c028102eb111679ef0ee4adb36694038bbd91b770aea1497",
+        "records": [
+          {
+            "hash": "c93369ff98a05f8582fce6f4144c2fcb56b24cec51c47f60b43e6b9df786ca6c",
+            "scaled_error": 7.347058201717841e-08
+          },
+          {
+            "hash": "5ae02945c2041632eb6b492e7814fa50a22088ea669fe02414e77a704fc1fa41",
+            "scaled_error": 7.975361522201379e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "cb0618f9d5717b1664e4be087b6a7ed836a32cc7441cc56d0016fc384a48e579",
+        "records": [
+          {
+            "hash": "583fac73096c423bbcc64be36475b13f9e82269670074e1b201990feee2d5c32",
+            "scaled_error": 7.857529077611764e-08
+          },
+          {
+            "hash": "54a98b67b7dd1981fd49da9ea2bec487c15189eef6fc7d62c33f546f4c8b818b",
+            "scaled_error": 9.608436954199267e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "be4004e1ab6aa216425872d6dbcc32839ea93a702ceb1f4664ab6d5a17c78b64",
+        "records": [
+          {
+            "hash": "b495611b418deceb16a1b0c1ad07a4feaf78a2ea80694434c8eeca32fdef55ec",
+            "scaled_error": 3.5674716707703944e-08
+          },
+          {
+            "hash": "a4647d7db8ba17501fecd4ad65e0432d614555bf276fdf5834748bf166d2acba",
+            "scaled_error": 8.841655717928563e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "fac02ebc342fb2d5e587d017638fb701e17f731741d9f8c15f34028bfa9d1851",
+        "records": [
+          {
+            "hash": "3ac1ebf9d1b68d529f82428dbe201e562f9a8d04af086f3f47ee993af1d84191",
+            "scaled_error": 9.220671915441955e-08
+          },
+          {
+            "hash": "abc71765c626b088ef2e7174b82fc0445810fa1b438a50f90de6c975eaedd987",
+            "scaled_error": 6.748796814579656e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "884f47bffa430a26fcefb077ebaa0a053f39d3ab0b63b07f6e0355f66381309d",
+        "records": [
+          {
+            "hash": "f2f46234d8b4c5cd30355d383592b840df4973fb99b228670920f7744de71c9a",
+            "scaled_error": 1.9286980222023738e-07
+          },
+          {
+            "hash": "0fa801e5fc852fa8e3bb95a65dfa3d28bfedbc6d420bdb0bb7e88e09ddf7314e",
+            "scaled_error": 3.839439626221193e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "31ed92a25c8298772746f1c03a2e27754942764b25b2841a608f6d025e5da561",
+        "records": [
+          {
+            "hash": "cdcd10be6c7b6017ae49ddc89865e001e7cea38cb556b9a1ab09d818c32d0d83",
+            "scaled_error": 5.400967628356373e-08
+          },
+          {
+            "hash": "99ef13bd95e106428042a97c47ec0e6989b876edc619ebc05a8911bd5aca9688",
+            "scaled_error": 9.186497798555716e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "5491360e1bfb242e6a47db4b53ccf098d6d78480ae0212711771ec93a67c8ac1",
+        "records": [
+          {
+            "hash": "35221eb0d8e949d06a114239c9245fc5a9678c2b8d4048109129eb1f6ce3179d",
+            "scaled_error": 1.1350680335357139e-07
+          },
+          {
+            "hash": "09b473e5f6d81a8101b78bfc0d4f24e6db80402aef2f3e29108a27cd28a42a8b",
+            "scaled_error": 1.377830092313441e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "7f0479395d58fe5ef5e0aca7a7922269d729bb8dc5e456972e5d902f4ed5d176",
+        "records": [
+          {
+            "hash": "0f293b30be5559bd925dc5631fc82a9101e5f37ff13b6ba186adf5f6f7a0a59b",
+            "scaled_error": 1.759628736384743e-07
+          },
+          {
+            "hash": "846fa1c31fd3612c9f22f4cdf6af286ba534e2cb3d9f7be4afae0e7e20973aed",
+            "scaled_error": 6.81221266895233e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "7657a5afa956373eb7f8006ab917ed3bfb3c840c0e6d9c461e6107bb7cc86f41",
+        "records": [
+          {
+            "hash": "f8fa318240d3c0ee1b15a27c3e4676b18f5565b991b6ee0f470bb3543449c9f1",
+            "scaled_error": 8.792930144327901e-08
+          },
+          {
+            "hash": "9455fef4355d7188e4af137453ba240cfb75996359127f9f15614f1962becd94",
+            "scaled_error": 8.582360039495596e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "afa5b9b46199aadc6fee89f0a9b4a9a98d879198f62036c9c76159bcf3a05389",
+        "records": [
+          {
+            "hash": "6003ce19a3ba8485abffa748c62a764e1a4edeee93d169665c2cd87324994bfa",
+            "scaled_error": 8.892380372326213e-08
+          },
+          {
+            "hash": "7d6f46d7cf1594eca0c8ff889afd99cde531522047a509a90368efe034d1d205",
+            "scaled_error": 6.083396605133966e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "f05ccfcbc417b329afc0444b532d46a293d00bdca086183527c21ff50dc7f803",
+        "records": [
+          {
+            "hash": "509ecd89e4d7aebac92046eee9b16ccaf85278979c017faa1e3c7ecaeabab92c",
+            "scaled_error": 1.0627602285858753e-07
+          },
+          {
+            "hash": "f44249f2974fb393f99c7cd10dae249e183d64c1e7d39995c1040568cc4a4c87",
+            "scaled_error": 1.2900236303040046e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "0212d205feb4d0f58a1485ffd2cc759783455280d8bb58a609633d08846554cd",
+        "records": [
+          {
+            "hash": "62a927b673aa67d6d3373c1a6ff240ae503246214cf68de81aba235d5e591ac8",
+            "scaled_error": 9.413589095566991e-08
+          },
+          {
+            "hash": "9255c21ee085044451ab853e33d0fd5b2d445a54a24094d1f302c70d38d7509b",
+            "scaled_error": 9.88839899203264e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "fc2dff97f86f0c99aa7394962dcc7080588ad6c8a27aa9aba18c7bab96b19c47",
+        "records": [
+          {
+            "hash": "736e9fb2ef1820bdd0cb8a0314ac41ed2ffeb8dd6fe0ca7d61d687839bacfa3a",
+            "scaled_error": 1.499544188268324e-07
+          },
+          {
+            "hash": "9636e7bcbe7ce362c544caf5b0d70e16d84e51e4cb83b3297ec4b9655fb25b6d",
+            "scaled_error": 8.330006079654293e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6fa48b2c7c8a9f62147764a87f925665f10b303c0cd6206b60ece8d072d11e47",
+        "records": [
+          {
+            "hash": "566a8217f6d211dd313db7ef01e698c63443e1e1c869be58a07f6872f6e6399d",
+            "scaled_error": 2.630855795980585e-07
+          },
+          {
+            "hash": "b21e0e0463886b280b4b7e786e9f0b4172906c2778eb954a1330b258f44a1eb9",
+            "scaled_error": 1.5692554366887536e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "8eebc5ab1d7269c1166ee7570229eeb733409590396b238ccaa51228e6e87ff3",
+        "records": [
+          {
+            "hash": "2985d0aee1008e56482b2cc5bd55c51d99d90b3d00a6ea78fafa4e2aae8faf8d",
+            "scaled_error": 9.493788056288473e-08
+          },
+          {
+            "hash": "30419d1bb17763e2c20278ed643f690c4286e0d0c0849872de8dfcf341125389",
+            "scaled_error": 1.168449688577007e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b82f9bafa366714e4e7aa57d6ea7e10e551a4396b9f9071ccae400a2cfad2c43",
+        "records": [
+          {
+            "hash": "cf27742dff49c766b380db1b4021fd6615b6bcad2923c4477c579b08b5119bce",
+            "scaled_error": 6.778163491452335e-08
+          },
+          {
+            "hash": "37ba47179643f37576758e359697c8ae3d9b6e0b2b30e0963e5148047032f227",
+            "scaled_error": 6.540328249118374e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "4ed99458e5c2be05b03bef479942044da35a52c31f410695c914daa825e26fd5",
+        "records": [
+          {
+            "hash": "891c3dbe1f7b3facc7413614d92393e04df007db5ff05b415578ff5e4cdf25b1",
+            "scaled_error": 1.2107942624242856e-07
+          },
+          {
+            "hash": "4a7c9ef5573bbe3dcaa3038bb2a879fd1eb69dfc50319c08f6f819c5c63ec4a6",
+            "scaled_error": 6.904214518366847e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "34ea5b3d410962225913bc38cfcab2c5e55e1f45e806fb208532930ca1a5332c",
+        "records": [
+          {
+            "hash": "3712be81f8589bfd83805114fd2f6a97664da678a36fe75c315522624b684c2b",
+            "scaled_error": 1.0308432144273308e-07
+          },
+          {
+            "hash": "f9aa146869b244ab7e99640ebce188050e0e52b14b37146afc89677bc3559ae1",
+            "scaled_error": 9.785610527003221e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "c7464b21aedd146d5de348d9ad597d566912bb59673b5662fc80097d46b3f0cf",
+        "records": [
+          {
+            "hash": "0faa54fac7d5600d5d3b93829b94f23a6d5e0b6fdbc313863f39b693e7212b24",
+            "scaled_error": 8.92019829633204e-08
+          },
+          {
+            "hash": "4206423086e555c13b9939308cf36e1e8bcd9b246d7a7f763876d52e0f5694e2",
+            "scaled_error": 1.1458170769753577e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "a796f669fb8f243544f72b9bdccd8518979d06094739a7257ef467d85d8bf7f8",
+        "records": [
+          {
+            "hash": "4bccd6e4ab4b1f03a7bdab8139b961319592149cba96153fa92b73516c716f5d",
+            "scaled_error": 1.215085636399905e-07
+          },
+          {
+            "hash": "33865ab0edb2efb8dcd5b1a8db2de0882d32fa911c1d20c3ac0ad6c53c2915cf",
+            "scaled_error": 1.0550202498347628e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "3bd5a64b3c78ca3547123ed23af06eeb65bc305fafe2dab2419c2d2ca98f77bd",
+        "records": [
+          {
+            "hash": "30b2896d9cfdb65649691ddc00b10d0732a96771a345262f3fe1596912dc60ef",
+            "scaled_error": 2.1865980870393106e-07
+          },
+          {
+            "hash": "c90e617f9ad70673afea4d8944a24f615382a6f88a29206444cc0b8732a67f37",
+            "scaled_error": 7.821912628719565e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6f7f7c8705b23ec6ea2bfccf67d3805f55f05c1248a01a9ed057e29404418873",
+        "records": [
+          {
+            "hash": "7fee385b16aa9dd479157ed1d921d0f4ee056157903e9e4d007d73877345e3e3",
+            "scaled_error": 1.1438279520433331e-07
+          },
+          {
+            "hash": "699538518e9a4f45754285d0072d41fd84a6e3bce7a70dc3815bdc7fbd7ae1a8",
+            "scaled_error": 8.120967793713919e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "2e858e255f58da508bf1cf5112cf7dcc4785d5ed9052084d2667f153b552a18a",
+        "records": [
+          {
+            "hash": "1ae26c53e0103dce6af116de9653e0beca66f6202ecc2ded62d2975fa0778164",
+            "scaled_error": 6.206392114253457e-08
+          },
+          {
+            "hash": "3bb17c6a3d7d8ad97627f1539f51439539e7314731f935902afcda4868c9fa17",
+            "scaled_error": 1.2641277808617242e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6c910ae1f73885dfd58b74db818b710971774aaa18f68c3add984758c418a6b3",
+        "records": [
+          {
+            "hash": "00c52d89a3e139ab45f026d86a4664354efc28c537a7fc859a0b0c607cc1c69e",
+            "scaled_error": 6.756141452267164e-08
+          },
+          {
+            "hash": "6d2c30afb1c5dabfe49e7c82d67767e8b7cac33c4655d26063320e6bcdda130f",
+            "scaled_error": 9.33714624254819e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "750b81cc76314f9d5fbb5b30df37ce918dc1f813a8f83afecf24bdbab93c9019",
+        "records": [
+          {
+            "hash": "3ac212f2aa833bb0678203bc9abab3a8feef7aa91d2b27891f9431c684b758e3",
+            "scaled_error": 1.186269833547859e-07
+          },
+          {
+            "hash": "3e083515b1ed68931e428a54204ec102ed65b767af777184fa60e47834ebeaba",
+            "scaled_error": 9.330941109026351e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "ba13e996d345dbea6b68d50f133c2fce706249841a11f0b34e1a6424fb834d67",
+        "records": [
+          {
+            "hash": "c4662bcc94e7044a56c3ffdbb9375ce3a94bd1f36660e2f8808bbc7782e256c5",
+            "scaled_error": 6.568072071592558e-08
+          },
+          {
+            "hash": "0deb54d999a566f046d344bd4d9bcf825c86a94ed57b55cf233647af106737b7",
+            "scaled_error": 9.519925466231698e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "7cf3749a187358b6f0fcad9bb446d89b499d0249d22c60bc4ee336e0cc104af2",
+        "records": [
+          {
+            "hash": "76e70310f92db8c7bcef35c0d28e3eaad509f0627a4fafc92b9ea23bef869b8b",
+            "scaled_error": 1.9350537914823316e-07
+          },
+          {
+            "hash": "5c00df845786ab7206f2e393830255cfae0c4afff1d6544be6b39043f33a866c",
+            "scaled_error": 1.323954617100118e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b5730398d5eed07b11fdeec176d5cac53bdbb7abe1a3a161f1ab8e3bc31957d6",
+        "records": [
+          {
+            "hash": "ee4e827be61d56650692e2870cadea9d3c31720fae8735e61153b895a93ef2d9",
+            "scaled_error": 1.2945917104298905e-07
+          },
+          {
+            "hash": "860844e377f34d4ee2ba4092cd3c04b0f6043ca4e88eb5393a19e1fefeebab73",
+            "scaled_error": 1.757055745112575e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "547b314f96c8c6cdb9be4ef3118443f8d232d01ed9b3f3e7e5f49a18ff36b59c",
+        "records": [
+          {
+            "hash": "7602b55a69792ffb0c66933035333292a8f762dec190f7eb393622316d5cc376",
+            "scaled_error": 1.1144990239426979e-07
+          },
+          {
+            "hash": "174f6b55b4752f9094b063f77d5d5da5c5e7c07133f728a760dae445533648e0",
+            "scaled_error": 8.173876869526114e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b9bbc9e7801893d506661509db16222fbfcc85e81a3cf8e503c0910cff7d37ce",
+        "records": [
+          {
+            "hash": "6dad8e6953613885672473c6626e2d5086f71e6921ef322e95e3ae84e5aac217",
+            "scaled_error": 3.048793108041494e-07
+          },
+          {
+            "hash": "c202c92cfdb4ac872633555aa3576c1fbad4af2e385de88e0d043c8db6f5edfe",
+            "scaled_error": 3.3504608161599417e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "31ab1b4c1e5962079520c5ac67daadc0730c853d16893c2e8be15f031c493376",
+        "records": [
+          {
+            "hash": "9bf2e2c5ef7454817953ccf93ce23a67c0221c0814d6dcb46830b41aaf8d9199",
+            "scaled_error": 4.542812577341352e-07
+          },
+          {
+            "hash": "a649254851298df76246c7956c4bebaf3b80af774fe239d40c56a3b2b961dcf5",
+            "scaled_error": 2.1077420756861397e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "37fdab5e475e9422d0922213166c3931d498e0dd21c7726d75cf3bee4277fc54",
+        "records": [
+          {
+            "hash": "593162f9bd1edee3020bc399ec2536612f6ee848c3eb3500c1d28e86ff5db919",
+            "scaled_error": 5.7993175537263577e-08
+          },
+          {
+            "hash": "e997d7f7a4f233f2565e323567999ca7ec97aba903fcd32fe70a9c6a6b32bcd8",
+            "scaled_error": 1.1007777565274289e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "bbff2db0735194cf3e897ceb569f8827491b30e9b7452866e55aa136bbcb3f07",
+        "records": [
+          {
+            "hash": "5f98a6aa31942ffc840105de23b2fec4da5708cb02f7e75c8821609c2bac25c9",
+            "scaled_error": 1.645335568055887e-07
+          },
+          {
+            "hash": "72e45e6985af7d25aaa3081362cf165990190178f3790e6c0717c189047b214c",
+            "scaled_error": 4.283651488192606e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "f4f4f4bce6440246ae538f1d507d1a19c5c277fb042afe0334fde9772cb09108",
+        "records": [
+          {
+            "hash": "c5512ede7bf9d99ce846f41d6820003642f90e2cd466084ec5ede725c18dc555",
+            "scaled_error": 8.922767526855535e-08
+          },
+          {
+            "hash": "01f3a60d832750f509bde0a2d98aa4d6b9bfd896f921dddd7622a3c6bae847f1",
+            "scaled_error": 1.234419336055161e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6640a922b628710e55788d678584db6199a1fa56301143ae703b39827c8c656d",
+        "records": [
+          {
+            "hash": "4da04ae127d3c1f78d6f43fbc70ff96c774f12fd080dc69795be4693eadb3296",
+            "scaled_error": 2.8289894773735204e-07
+          },
+          {
+            "hash": "633df80b696c32c8e112be8cc93086e8e5cf5e5ed8219e62126c9d9fe775be38",
+            "scaled_error": 3.001461868276796e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "4a4392d05bb7c4d41857e47a956ef0ba539462b9cc8caceff23ab412624ec43a",
+        "records": [
+          {
+            "hash": "395a7358c552546df396881e2c2cca1ad5485c3cab0ac4b5fb060d46a3fb2023",
+            "scaled_error": 1.4594249075303418e-07
+          },
+          {
+            "hash": "a945432b965c4d9dcdb0270ee692e2407d2e7f63c7e1eee2adba360b1a7319dd",
+            "scaled_error": 1.4444040981335673e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "fa6e33dd24de9587c38027f15c2a515bccf84568a81536262495f7700f96d9c9",
+        "records": [
+          {
+            "hash": "edfcaecaa3c5e6f9cd09ae0707ded30fe4166933848b72493fd784b970669a6e",
+            "scaled_error": 1.52487303444888e-07
+          },
+          {
+            "hash": "4555f1188faa46ff315e1d9ed5b5e6461a432498f22e2c738167bab78ebe2c1d",
+            "scaled_error": 2.7474901588479343e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "a29876223d900595e11eb2cb79f4021fc872d02cfbde4aed5e538970843d8b60",
+        "records": [
+          {
+            "hash": "6f7606e9f73feff99d4aaa45e819df55bce9e6772d022039069c8e7464468f7d",
+            "scaled_error": 6.734548337899755e-08
+          },
+          {
+            "hash": "8964a2b4b8097e47d31bfd69d43b4201dfd1e5e85c6d4528d7441cc528e466eb",
+            "scaled_error": 5.153596516329961e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "94c4a2c448603ccbb4f01f6595bb58edec5dc7fa4e90951972c6f0bffe79b1a2",
+        "records": [
+          {
+            "hash": "24636da98f9feb5768caf76f508ebd3d3dbee9d2967d00243005703f78777099",
+            "scaled_error": 2.392972235245019e-07
+          },
+          {
+            "hash": "81358ce5008d92154d41c8b10de93450aaf762c0e763221f8cfea7aebf05ead7",
+            "scaled_error": 2.0129092241452168e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b66febb84d990c36c84acec3a42c15221faa6962251e5eed178401f2d8b8297a",
+        "records": [
+          {
+            "hash": "8435e7484aa750f6673a1f2f48961ddf768bf5657d55f64420bad2fa67d37550",
+            "scaled_error": 1.8191213692900187e-07
+          },
+          {
+            "hash": "07b7c4da390edfe732133ce2c748da51aeda40641bbb0b3557a228c655187208",
+            "scaled_error": 2.2005836398995127e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "30da8b51a3927f2ed93dbe570422dd5762b9c943a8d1e955735a49b1f7e54b28",
+        "records": [
+          {
+            "hash": "ebd478566336d619e75741da173339d207efee8997402720a1723ecc42f1faf2",
+            "scaled_error": 2.115146434017667e-07
+          },
+          {
+            "hash": "3c96df59102f5d5a2bde3460ca0941c88c93e64ffacd40ff5d14fe2b1c632956",
+            "scaled_error": 2.729801273607438e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "c7bfadffc6a5154388f73f832adaeee9edca3be601b76967ed7e4834551a1675",
+        "records": [
+          {
+            "hash": "7e637d893e7495ffcaaf1136f6e7ce06ebd034aed27ab6b58ba668b84a143f74",
+            "scaled_error": 1.9739962687966648e-07
+          },
+          {
+            "hash": "94d13a8b9ea9573e74615927890a18f1da07f1aa649717623428e301c95463aa",
+            "scaled_error": 2.0648896050615929e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "099eb14db53deebd45198dc53a369c21cf3eafbbc9e6bf3b65e06c3b98464758",
+        "records": [
+          {
+            "hash": "6c2a1bf140b2d803e07058dcdd1a11b4aa2660a2f7f0e87871a0ac31249a138a",
+            "scaled_error": 2.4444906421489235e-07
+          },
+          {
+            "hash": "ea6623c1c7363e8d515431aa600c00146d3e5c831df330044284d498d7d9bdac",
+            "scaled_error": 2.634231856200099e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "62e4d8e38a13d3f4cf41dabe14b159c86324d0902c90a7940718a981d956b85b",
+        "records": [
+          {
+            "hash": "36f0073e4b443161e0cd319eb7c10acc6fcb404895d0dedeceab492aa742d712",
+            "scaled_error": 2.1304805324207828e-07
+          },
+          {
+            "hash": "baea670d9d33fa8bde78f7bb4b6696c76d39d748c11bca199d1ad7d6342c3392",
+            "scaled_error": 2.5846682028574203e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 3,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "6f4eef034b79587a4f6bc6c1e3e7c310a7bc2be4561c826252b9669328dc72a9",
+        "records": [
+          {
+            "hash": "3793897419b3e3cca8cece9882be11736ec0504dadfafd7cc2a71b485a5f8c4b",
+            "scaled_error": 2.7311779485198464e-08
+          },
+          {
+            "hash": "6cf84de0a422b4958c672654a7933a2c99a356967034d86f1c8ad9b4b4fbca5c",
+            "scaled_error": 5.1237888053538136e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 5,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "b5d2c56bd7a582a27242a7ee7278728680cecd7cff478ed2652b172b5e254b47",
+        "records": [
+          {
+            "hash": "6b054e1634281599e9ef2ba272ae46c71652d66c2c02937e7321d1943671bb83",
+            "scaled_error": 4.440541788669363e-08
+          },
+          {
+            "hash": "a35fdc9914be899872c760602dc1bcbc3fa79249f2815d8d3a6ee9b60818f5a1",
+            "scaled_error": 7.67232109873059e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 10,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 1,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "e57e5f5777bbf982d55cca32b23a393274d6050923af06cc356312cd9184fa77",
+        "records": [
+          {
+            "hash": "f19c99f23d0b8e83168847cae22087ac691e1f0768b8671545d0b8164b103f62",
+            "scaled_error": 1.0853020655277755e-07
+          },
+          {
+            "hash": "62a3fbcc8ac44ccc83b313d3fa3e70eb2c230e325718895e0b6d5be3ded2b77b",
+            "scaled_error": 1.281584995220955e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 33,
+          "n": 16,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "a72461dd25227aa20641ea94a394e18dc890a63cbdb218ad51e6f0b0e9f86a5e",
+        "records": [
+          {
+            "hash": "0a64bd1036fe654a21921e7ac618a984700f2f340c6d0a64834167b6252c7ff3",
+            "scaled_error": 1.3820452703928345e-07
+          },
+          {
+            "hash": "7428bea0d92f2a26dc7c32617c75b3661930f78f1744c6f891aaf8c62f69ffd8",
+            "scaled_error": 4.4565227103529626e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 95,
+          "n": 16,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "5ed340fb8359b1bafa618910aee45a53536519365ec978dfbbb58074991a4c2c",
+        "records": [
+          {
+            "hash": "939290a8d325d07abc8690512ad0e8211a3b579b8a9729708597c067a213fd03",
+            "scaled_error": 4.9623890248754425e-08
+          },
+          {
+            "hash": "2ac43b18719a29cb79c4544499795b8eae913d7ef4a811ab5deb44050e89c053",
+            "scaled_error": 7.658057436699437e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 31,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "fab99ecaef9cced575a0ec95ff247564c33a4fb7cd08e04649d0a3886eec1065",
+        "records": [
+          {
+            "hash": "d8763043c42cadd53b10fdd895e41d37cab23021f03e4bd4fc66bbbe50338da0",
+            "scaled_error": 1.0448826853334322e-07
+          },
+          {
+            "hash": "e86290b9139a3699e5dc793be81b127cdf396d51cead801594e16a80f2e3ecb0",
+            "scaled_error": 1.1216171731139096e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 1,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "eb1404b6537238ff0d4265b7039c4360f3799d9671f0a1c869ae662658ee5beb",
+        "records": [
+          {
+            "hash": "19771d4485ad6003837b727c69bdfc43465d3a21c534e9417e8fff4b112f979d",
+            "scaled_error": 6.933888419371812e-09
+          },
+          {
+            "hash": "abeb7312593aa56c028393f830c2c6d37c93cbf34de18d2e2006b5e2b4b888af",
+            "scaled_error": 2.6956652234735517e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 20,
+          "m": 2,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "44589483d74a619dba5737f0b813eedd01dcf5495806e0fd732c22f5d6e38cba",
+        "records": [
+          {
+            "hash": "06e52858dafbcbaa985750ad7bad97d49f2fb155e2d2ef00a74b894fd1f57f71",
+            "scaled_error": 2.0026438982041375e-07
+          },
+          {
+            "hash": "466c020bf0d0cd964f623e18c1b49b2834ed3903e1cc6799742eaae92bb6d5e0",
+            "scaled_error": 1.8869863557055214e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 12,
+          "m": 17,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "0612b3b423110dbe8d4a5036d872f4c34baf480fa68019e5db3ea4544b0d6163",
+        "records": [
+          {
+            "hash": "75868942074911a4f19c12fd29b003ccc1c36c35c418ceb97602daa6ac8c01e1",
+            "scaled_error": 2.1696981587623066e-07
+          },
+          {
+            "hash": "6f504c7d6a07b3e4e7d58fa162a8cb1e2ec060e05af436193874b4e6ff0818fc",
+            "scaled_error": 3.2066436619685863e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 32,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 4,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "bda351748b792083f6a2c407a14cfed79435866a77a6a6fa5060d113bb51d661",
+        "records": [
+          {
+            "hash": "e93c0b2450d424634729bf1d0545e361bd7c0cfae34d8621fbd00a02bf782e5e",
+            "scaled_error": 0.002976284903172552
+          },
+          {
+            "hash": "eaa0565bf2a6bd50ce176d30fd94ac4a552d82aca05b7844b57cdf0bc7612d37",
+            "scaled_error": 0.005479656360316534
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 512,
+          "n": 32,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 4,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "b60aa9e1412990f438cf9a332ddae012a59a46c4a3f3fab44cc79df30b0c9f8e",
+        "records": [
+          {
+            "hash": "c75361352ffed1fb59c310705d04215ed43cad91300f2facdc48a4370b2a3256",
+            "scaled_error": 0.008097688734503467
+          },
+          {
+            "hash": "5dc549122fad1d2e15585f61e1e3ade20387f5f5041d1edeed681c16b336ddc7",
+            "scaled_error": 0.003814469328035305
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 16,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "96f4407ff3659522e0bca1c6b8d7ae28e59170dc2a87f6623b18c3993c4a9d9f",
+        "records": [
+          {
+            "hash": "61281c4bd0d68a68712dbcff6cda3e6bff57aca820054c80550087c3df90b4e5",
+            "scaled_error": 3.0123493542786473e-07
+          },
+          {
+            "hash": "7c1985e9e252cfc0f057df4b5e9948691285cc96eca94ca4e8064a364eff6fc6",
+            "scaled_error": 3.0800468657561284e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 16,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "7a2f91b4cf7609c37a18b5bf2fe6fe21f913037ff18c7bef0c22df6ecc84389b",
+        "records": [
+          {
+            "hash": "66ed103b649f14f7f789afce2e13cf8c63641b167ae6a161c0496ec4639395c2",
+            "scaled_error": 3.320727730422498e-07
+          },
+          {
+            "hash": "04ff0297cdefa6092b944525437a9ec00a82a8720d18ae63f7a57527ee39b57c",
+            "scaled_error": 3.5573220422517807e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 17,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f4a8dd278268ca10138f2cd49e5f78ba41159a514920341277de942a2ac35623",
+        "records": [
+          {
+            "hash": "aa67fbeffa38a66d8d0fd65d5ff6f4060246697a31368f88b6cbf55bc18ce72d",
+            "scaled_error": 2.74460679770219e-07
+          },
+          {
+            "hash": "8088f0a357428886c565d44f228db4d5b9299bef3e752b0df5bc61c43d99b357",
+            "scaled_error": 2.910491353309266e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 17,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f5effc94f9573acbd6e7e432000d2b732f7b4a88f57a9bc60928616e2bee631a",
+        "records": [
+          {
+            "hash": "22f27946c1fd3d4fe6b6b347464b4c6ed525f03c5f8b88613c868162cc6fef6a",
+            "scaled_error": 2.8142863122481447e-07
+          },
+          {
+            "hash": "05236b00fe8971f6e8ee4301cb04772a35c50454c7a8cd36905b73bf89b61bfe",
+            "scaled_error": 3.5725627552066967e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 768,
+          "n": 3072,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "040d99d0ae0b6424913375a72d85ff8ecfc13311ed5b06aab4488dcff8ad2ffd",
+        "records": [
+          {
+            "hash": "c7f168ced44df8dd474221db19b29e94caf45a1ebcad602a705410e6314a9e85",
+            "scaled_error": 3.2769938318926145e-07
+          },
+          {
+            "hash": "d5aaac851abce3256b8529c610519f0e11304c4e0aad40308606286c440ff8c3",
+            "scaled_error": 3.19553552484112e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 768,
+          "n": 3072,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "d0e347a2c639957ffbc99c59075f0c8ffd038c62e5fc4ebb8a4712b94c6019e1",
+        "records": [
+          {
+            "hash": "b6c82308152008f5c987b2bce2fd4d9b6e866b1d1c136c44cc8e0a9dc2297ccd",
+            "scaled_error": 3.09477203575146e-07
+          },
+          {
+            "hash": "d8657f5ba6827d1fbe94693cef45f893ae5465e285233c79f2844c2de20b441a",
+            "scaled_error": 4.2283259255351783e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 3072,
+          "n": 768,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f97db9965d87e776576e337302da7553bf577c438041dc043db8a71bdc695e30",
+        "records": [
+          {
+            "hash": "2b2db3a4bc26dbc128a32c667c4e9929d2d3cc90bf26087e2fff2f7f0297e549",
+            "scaled_error": 2.457086612932801e-07
+          },
+          {
+            "hash": "ff7451664efde6263d2f3bb6f43a0a0b6a308e1d6456a5621d941a2ae3b71e88",
+            "scaled_error": 2.446598145861879e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 3072,
+          "n": 768,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "bd225d3165ac279f7fdeb5bcdbce6f2a749c5b6d455c207e7ac0a7d00ed66305",
+        "records": [
+          {
+            "hash": "1f38923b962d28164c2ee2dac4992a9fc40c8b3fe895eba3eaefa1ed040c340e",
+            "scaled_error": 2.901616962787215e-07
+          },
+          {
+            "hash": "cacd4eb3f2a2ec94c9ae9f28994bab3272e053969f27258012fbe7ee6097d36a",
+            "scaled_error": 3.0695831292584747e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 384,
+          "n": 384,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "93c3e3f305e721cd30e426d031cdf59d6984bf4f6377755163e2023f0cc12db0",
+        "records": [
+          {
+            "hash": "45f4d64c0e62e1085875eaf95079d4b7e7b02dc67a60909d9cef321a4c580cdf",
+            "scaled_error": 3.5285115676420837e-07
+          },
+          {
+            "hash": "483ae70661a60c0b0ed5473006c6f8cdbfe9a71425facbfaf8aab49fd85f586b",
+            "scaled_error": 3.558246665921389e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 384,
+          "n": 384,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f031d274379a9dafbede9073520d0b7b5419620516f5cafee8bdc102534fd2c7",
+        "records": [
+          {
+            "hash": "e6cd058cd8176ee31144b88e60a10017d4b2f35287bbc3ec4fea6398ed739288",
+            "scaled_error": 2.8889401098908183e-07
+          },
+          {
+            "hash": "d291ffd34204a8209cf9975faabf6523ba4f65fda7153b54fa465eac94e1097d",
+            "scaled_error": 3.3629585910297573e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 127,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "61b4f8e70fb79f487e3705ba0c25e1b229e072c9336ac40ba6b66af25013cfcd",
+        "records": [
+          {
+            "hash": "e8796c62f92ee75ad7313344d76e8fb9a4e231a5ba5f179b5a4d965126f834b4",
+            "scaled_error": 3.165324749404163e-07
+          },
+          {
+            "hash": "1fd39db404d42fd1c3a05be76acb5c0116905e17d7477d39cb07dfdf928e4c84",
+            "scaled_error": 5.905070770745879e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 127,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "c4df6bb525d11c8e2b9310e729f47ab1956a7fde4cde2ae7ef2de3c8a1fcd7a2",
+        "records": [
+          {
+            "hash": "4d1b3b027a1727b753ab62e010a36ad938585b56ce75d1def6f7d68aa8ed8273",
+            "scaled_error": 4.954288554118066e-07
+          },
+          {
+            "hash": "9d3218e9b6c98252aec53b930649b0f24666894f0d0199196c0f82b750ddc21f",
+            "scaled_error": 3.047904980815794e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 2048,
+          "n": 2048,
+          "m": 19,
+          "bias": false,
+          "zp": false,
+          "threads": 4,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "fe6310accf9e913e5e08e1ed1018f6375c4a9679827417e3a77a744176d97164",
+        "records": [
+          {
+            "hash": "4c45e960150d3d4183c3fc8e330a2609e0734d06d663db1c02bedbf231b5334f",
+            "scaled_error": 2.6892883990962644e-07
+          },
+          {
+            "hash": "7bc55221223a50b847d478916653cbdd53e5db210a9a81c3d71b554c62bf76b7",
+            "scaled_error": 2.7731497389100007e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 2048,
+          "n": 2048,
+          "m": 19,
+          "bias": false,
+          "zp": false,
+          "threads": 4,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "56b5a42898216f5be09409a8f3712154e8eca243a6f450562070505e3864cdfb",
+        "records": [
+          {
+            "hash": "45e8799cdd13e52efe5e6d3aa22baf64b432142325b1f0b254eca838e0ce80a8",
+            "scaled_error": 2.955219409474573e-07
+          },
+          {
+            "hash": "960b0e1aa5aebe0e6645596e25757497c60fa56cad99db297cffe690676d3158",
+            "scaled_error": 2.9484912079646403e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 255,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "da64b17a1ff152777b8ae627cc18468760ac642c9a759883b1a7d45899bdc8ee",
+        "records": [
+          {
+            "hash": "a19a11cb77b84d2cfef9f6f0bd862cec07792733d776766017a823c02877c004",
+            "scaled_error": 3.001337127781401e-07
+          },
+          {
+            "hash": "1a5309d9a6e7c1ac6aa01557e2f2844ec60100fc58d198e66478e41ca8a61a40",
+            "scaled_error": 2.995096457316123e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 288,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "357975e67c78f15c354ee5c67da58e00df1ae089ce79e81450f1b8344ea48700",
+        "records": [
+          {
+            "hash": "b6fea70ec3d2b9c9679f3ea4a43777eb5bb9bc1f296a67a59af91266db9a76e4",
+            "scaled_error": 3.482568850732819e-07
+          },
+          {
+            "hash": "a6db35a8590ec5d8cdcb135451868ed987b7f5f7ce2490e8b5b4409260054527",
+            "scaled_error": 3.467524922985644e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 240,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "90b739a8cba26532e84428daf149862637f718df4f20bfd1d56a72039f2588a4",
+        "records": [
+          {
+            "hash": "cf4322fdfab29520477fc0a8e7e7c4f8bac34d7bbd795e955893a28e8b6dbcdd",
+            "scaled_error": 3.078879060995004e-07
+          },
+          {
+            "hash": "3308db43b5a6d66af10d8912349ee17ab73606878c41dbdfff5030d0f755b0ba",
+            "scaled_error": 3.5429043827513375e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 260,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "399b861221e1b5262e5b26a2764353103e5cd1fd38931d3ed6eb3376d23e3b6b",
+        "records": [
+          {
+            "hash": "bffee8d180bf7e3667c3aa3acc20c7e6454a0d980035c16a692f1f820d7c7958",
+            "scaled_error": 2.620844679651913e-07
+          },
+          {
+            "hash": "c3ccd93740471f7e0b5defb90ca54afb8bdca0ed48ff1742ddd40a5063440536",
+            "scaled_error": 3.1470321319209404e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "8640c44a1fc3b0997bff52a588ba23d571d19bcf18f5a93d70a8db653133a93e",
+        "records": [
+          {
+            "hash": "4e590e89d31cbc2e6604aa228a208eac630984036c76413d7e7fe714657d204e",
+            "scaled_error": 2.8256385992327833e-07
+          },
+          {
+            "hash": "20f22490ea61539dd51bf7d30def7a1a9a9ebb81c5bd75f7a89ffcf3fb13f801",
+            "scaled_error": 4.0648783438733495e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "2b4112049c11acb873289d69b49ed557fadcc6ce98f169fe057787fda859f58c",
+        "records": [
+          {
+            "hash": "80d26bce94b13504e7ad7e2a3b61f987a6af72d257d693e219607cf9032d4825",
+            "scaled_error": 2.842787490299971e-07
+          },
+          {
+            "hash": "39eff3b9514d438d1cea28c37036bb34b7d1b1d333b80f6a025f275a63c8f17c",
+            "scaled_error": 2.948137891083804e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "994481f7f8eb90eca55b167fb740c1c49706b21a1c04312f67717ab80c9a6b36",
+        "records": [
+          {
+            "hash": "95829333c7f6180a8d5cc1a4d6f37bbb1be04f4339a1349246fb6dab9735ceee",
+            "scaled_error": 3.0421394086907507e-07
+          },
+          {
+            "hash": "77969a582f9462bc5d9fcbf77b35a12b5bd70e473fccb70841ed28156f5bdf81",
+            "scaled_error": 3.065513356075476e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": true,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "24994cb9766f1969b89222f7006f20aec48d7c515f74b5a58aff3457a9b4a690",
+        "records": [
+          {
+            "hash": "6acbf46e28b88cbe30bd98fb2feeed48f710789109f4411cea0148a168d0c3e2",
+            "scaled_error": 4.15064846878503e-07
+          },
+          {
+            "hash": "dd8ae4c16f5ce66d9e1fb779da8d61348445c9d96af8d0453a81ddcb8dcbcd02",
+            "scaled_error": 3.2708741299913384e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 15,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "a2d0ba085bf4745dcd6a482f26bde627c327125b80c877a71dbfa48e9e08f14f",
+        "records": [
+          {
+            "hash": "13b21b8bed7c8a0954bb014e683fd79e912fcabe96d6b6533873f22f0215c677",
+            "scaled_error": 3.7462836035671765e-07
+          },
+          {
+            "hash": "1e62fea98ed1e5222117978eeb44071f23ecc388ff6c72c1165f8b91e1ebb432",
+            "scaled_error": 3.0389847187064465e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 256,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "41b12ab68c1a657082b0b33cf6832867c158ca581c33209643267472139c1bba",
+        "records": [
+          {
+            "hash": "e79184010677f9e3c015e2f7415645db355a156e36839b5f74cb655604c502d9",
+            "scaled_error": 3.449165443913483e-07
+          },
+          {
+            "hash": "a90f99debb870457eb897f6919727e930066c7611b52a88dd2d61e9f37835e4e",
+            "scaled_error": 4.698091486469904e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "dd6323b3f951901df23e9b071ad88d92f1a3f14950f8321ac6cfe08b5f716708",
+        "records": [
+          {
+            "hash": "93b9b7b89a6bb8509fbf3ed7a7a87e48e71382f8678319fe1463c20d06c8bc5b",
+            "scaled_error": 3.3300709560534066e-07
+          },
+          {
+            "hash": "c0693bf963c768b0621fe57f44b582848e5d5671424daf885e6aac3ec5c17d2c",
+            "scaled_error": 3.3516496132828577e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 4,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "f149a1976e5ec356841f9ee535cbf201a4040cb3d23a1da508ab25705c606aba",
+        "records": [
+          {
+            "hash": "16b81fb8e995fc018753cf90c4931d0654f2238d17d3a9646ba7bde4ed324540",
+            "scaled_error": 0.005031155739439293
+          },
+          {
+            "hash": "cb5f213ad0883f070e0a09fd41df9ebeaa6ea0c2ee44fbd7f99ce7adb2385c3b",
+            "scaled_error": 0.0056096496969172596
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 2176,
+          "n": 2048,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "86f4e4116675432ac308b387ff0957d968d93249fe4a6e81041800917d5c126d",
+        "records": [
+          {
+            "hash": "8fc4271cce40c387923f3481179619341d42a542f4143af74b65aeeffe5e1416",
+            "scaled_error": 3.0247331581210453e-07
+          },
+          {
+            "hash": "d0c629984555d3b23eba30afbe941ce3f4a72058bc0859239bca5fdd8480a6c6",
+            "scaled_error": 2.1996933219977949e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      }
+    ]
+  },
+  "v4": {
+    "library": "21cb234bfed5502f87b941319501971274cee5553a8b3aa800df79c2a06d88de",
+    "cases": [
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "df380fc61d304dda03f4fb343cce4477eee502970c3e169100667dd5bd33fea2",
+        "records": [
+          {
+            "hash": "09ef95b291424b76471f5b2b6cb5b14b6cd5d88ab9f5af09dc583de8989d2ea6",
+            "scaled_error": 2.252279233341068e-08
+          },
+          {
+            "hash": "33446485c5506f03ffd337c625e158b8647885b043d0181369cd93a8fbb9b701",
+            "scaled_error": 1.8713249735706434e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b7d2b44f0b98510dad91362047f9805c90e8b2cf9fe19759b9c61923ac6eb6cd",
+        "records": [
+          {
+            "hash": "a822afb1d353d296a60d99283d9cdc72f6a9a7a7aaba3706358877cfaec9ed62",
+            "scaled_error": 3.6004488795893e-08
+          },
+          {
+            "hash": "ab777a1ab8598bee3a869bce00858a2b3ff97c9139a8907dee24c0a213ccc8ca",
+            "scaled_error": 4.382950159883891e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "ecb03794a84ef2bee006ee91581401c8b6bae3f080c7fa1df56f884c05858009",
+        "records": [
+          {
+            "hash": "6dd19ecfb00894eed89e7a602fde25b9b4e0fcb190eeea338c41a4a6143dea10",
+            "scaled_error": 1.0777160458067505e-07
+          },
+          {
+            "hash": "59e1191aadd6545e6b82bf4251fd7f73795149d87df4e698db39c4b953a1aac1",
+            "scaled_error": 2.4694974946400945e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b2c7afbe076a910c52fd5af0b2d4d9450cd3779401cca09fdb940dd5348770ff",
+        "records": [
+          {
+            "hash": "51b6cde709812e12c5774d8a4d6662a42933fed28b239d12af3b1ceffc8717a9",
+            "scaled_error": 1.630750344996898e-07
+          },
+          {
+            "hash": "3e7fbde154e7d947c10182e8331a75f6fd7807fc2b57c1261392af3b6d4a2700",
+            "scaled_error": 9.486795122357733e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "8b14aa493c1d4711c028102eb111679ef0ee4adb36694038bbd91b770aea1497",
+        "records": [
+          {
+            "hash": "c93369ff98a05f8582fce6f4144c2fcb56b24cec51c47f60b43e6b9df786ca6c",
+            "scaled_error": 7.347058201717841e-08
+          },
+          {
+            "hash": "5ae02945c2041632eb6b492e7814fa50a22088ea669fe02414e77a704fc1fa41",
+            "scaled_error": 7.975361522201379e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "cb0618f9d5717b1664e4be087b6a7ed836a32cc7441cc56d0016fc384a48e579",
+        "records": [
+          {
+            "hash": "583fac73096c423bbcc64be36475b13f9e82269670074e1b201990feee2d5c32",
+            "scaled_error": 7.857529077611764e-08
+          },
+          {
+            "hash": "54a98b67b7dd1981fd49da9ea2bec487c15189eef6fc7d62c33f546f4c8b818b",
+            "scaled_error": 9.608436954199267e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 48,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "be4004e1ab6aa216425872d6dbcc32839ea93a702ceb1f4664ab6d5a17c78b64",
+        "records": [
+          {
+            "hash": "b495611b418deceb16a1b0c1ad07a4feaf78a2ea80694434c8eeca32fdef55ec",
+            "scaled_error": 3.5674716707703944e-08
+          },
+          {
+            "hash": "a4647d7db8ba17501fecd4ad65e0432d614555bf276fdf5834748bf166d2acba",
+            "scaled_error": 8.841655717928563e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 16,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "fac02ebc342fb2d5e587d017638fb701e17f731741d9f8c15f34028bfa9d1851",
+        "records": [
+          {
+            "hash": "3ac1ebf9d1b68d529f82428dbe201e562f9a8d04af086f3f47ee993af1d84191",
+            "scaled_error": 9.220671915441955e-08
+          },
+          {
+            "hash": "abc71765c626b088ef2e7174b82fc0445810fa1b438a50f90de6c975eaedd987",
+            "scaled_error": 6.748796814579656e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "884f47bffa430a26fcefb077ebaa0a053f39d3ab0b63b07f6e0355f66381309d",
+        "records": [
+          {
+            "hash": "f2f46234d8b4c5cd30355d383592b840df4973fb99b228670920f7744de71c9a",
+            "scaled_error": 1.9286980222023738e-07
+          },
+          {
+            "hash": "0fa801e5fc852fa8e3bb95a65dfa3d28bfedbc6d420bdb0bb7e88e09ddf7314e",
+            "scaled_error": 3.839439626221193e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "31ed92a25c8298772746f1c03a2e27754942764b25b2841a608f6d025e5da561",
+        "records": [
+          {
+            "hash": "cdcd10be6c7b6017ae49ddc89865e001e7cea38cb556b9a1ab09d818c32d0d83",
+            "scaled_error": 5.400967628356373e-08
+          },
+          {
+            "hash": "99ef13bd95e106428042a97c47ec0e6989b876edc619ebc05a8911bd5aca9688",
+            "scaled_error": 9.186497798555716e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "5491360e1bfb242e6a47db4b53ccf098d6d78480ae0212711771ec93a67c8ac1",
+        "records": [
+          {
+            "hash": "35221eb0d8e949d06a114239c9245fc5a9678c2b8d4048109129eb1f6ce3179d",
+            "scaled_error": 1.1350680335357139e-07
+          },
+          {
+            "hash": "09b473e5f6d81a8101b78bfc0d4f24e6db80402aef2f3e29108a27cd28a42a8b",
+            "scaled_error": 1.377830092313441e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "7f0479395d58fe5ef5e0aca7a7922269d729bb8dc5e456972e5d902f4ed5d176",
+        "records": [
+          {
+            "hash": "0f293b30be5559bd925dc5631fc82a9101e5f37ff13b6ba186adf5f6f7a0a59b",
+            "scaled_error": 1.759628736384743e-07
+          },
+          {
+            "hash": "846fa1c31fd3612c9f22f4cdf6af286ba534e2cb3d9f7be4afae0e7e20973aed",
+            "scaled_error": 6.81221266895233e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "7657a5afa956373eb7f8006ab917ed3bfb3c840c0e6d9c461e6107bb7cc86f41",
+        "records": [
+          {
+            "hash": "f8fa318240d3c0ee1b15a27c3e4676b18f5565b991b6ee0f470bb3543449c9f1",
+            "scaled_error": 8.792930144327901e-08
+          },
+          {
+            "hash": "9455fef4355d7188e4af137453ba240cfb75996359127f9f15614f1962becd94",
+            "scaled_error": 8.582360039495596e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "afa5b9b46199aadc6fee89f0a9b4a9a98d879198f62036c9c76159bcf3a05389",
+        "records": [
+          {
+            "hash": "6003ce19a3ba8485abffa748c62a764e1a4edeee93d169665c2cd87324994bfa",
+            "scaled_error": 8.892380372326213e-08
+          },
+          {
+            "hash": "7d6f46d7cf1594eca0c8ff889afd99cde531522047a509a90368efe034d1d205",
+            "scaled_error": 6.083396605133966e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "f05ccfcbc417b329afc0444b532d46a293d00bdca086183527c21ff50dc7f803",
+        "records": [
+          {
+            "hash": "509ecd89e4d7aebac92046eee9b16ccaf85278979c017faa1e3c7ecaeabab92c",
+            "scaled_error": 1.0627602285858753e-07
+          },
+          {
+            "hash": "f44249f2974fb393f99c7cd10dae249e183d64c1e7d39995c1040568cc4a4c87",
+            "scaled_error": 1.2900236303040046e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 32,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "0212d205feb4d0f58a1485ffd2cc759783455280d8bb58a609633d08846554cd",
+        "records": [
+          {
+            "hash": "62a927b673aa67d6d3373c1a6ff240ae503246214cf68de81aba235d5e591ac8",
+            "scaled_error": 9.413589095566991e-08
+          },
+          {
+            "hash": "9255c21ee085044451ab853e33d0fd5b2d445a54a24094d1f302c70d38d7509b",
+            "scaled_error": 9.88839899203264e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "fc2dff97f86f0c99aa7394962dcc7080588ad6c8a27aa9aba18c7bab96b19c47",
+        "records": [
+          {
+            "hash": "736e9fb2ef1820bdd0cb8a0314ac41ed2ffeb8dd6fe0ca7d61d687839bacfa3a",
+            "scaled_error": 1.499544188268324e-07
+          },
+          {
+            "hash": "9636e7bcbe7ce362c544caf5b0d70e16d84e51e4cb83b3297ec4b9655fb25b6d",
+            "scaled_error": 8.330006079654293e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6fa48b2c7c8a9f62147764a87f925665f10b303c0cd6206b60ece8d072d11e47",
+        "records": [
+          {
+            "hash": "566a8217f6d211dd313db7ef01e698c63443e1e1c869be58a07f6872f6e6399d",
+            "scaled_error": 2.630855795980585e-07
+          },
+          {
+            "hash": "b21e0e0463886b280b4b7e786e9f0b4172906c2778eb954a1330b258f44a1eb9",
+            "scaled_error": 1.5692554366887536e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "8eebc5ab1d7269c1166ee7570229eeb733409590396b238ccaa51228e6e87ff3",
+        "records": [
+          {
+            "hash": "2985d0aee1008e56482b2cc5bd55c51d99d90b3d00a6ea78fafa4e2aae8faf8d",
+            "scaled_error": 9.493788056288473e-08
+          },
+          {
+            "hash": "30419d1bb17763e2c20278ed643f690c4286e0d0c0849872de8dfcf341125389",
+            "scaled_error": 1.168449688577007e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b82f9bafa366714e4e7aa57d6ea7e10e551a4396b9f9071ccae400a2cfad2c43",
+        "records": [
+          {
+            "hash": "cf27742dff49c766b380db1b4021fd6615b6bcad2923c4477c579b08b5119bce",
+            "scaled_error": 6.778163491452335e-08
+          },
+          {
+            "hash": "37ba47179643f37576758e359697c8ae3d9b6e0b2b30e0963e5148047032f227",
+            "scaled_error": 6.540328249118374e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "4ed99458e5c2be05b03bef479942044da35a52c31f410695c914daa825e26fd5",
+        "records": [
+          {
+            "hash": "891c3dbe1f7b3facc7413614d92393e04df007db5ff05b415578ff5e4cdf25b1",
+            "scaled_error": 1.2107942624242856e-07
+          },
+          {
+            "hash": "4a7c9ef5573bbe3dcaa3038bb2a879fd1eb69dfc50319c08f6f819c5c63ec4a6",
+            "scaled_error": 6.904214518366847e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "34ea5b3d410962225913bc38cfcab2c5e55e1f45e806fb208532930ca1a5332c",
+        "records": [
+          {
+            "hash": "3712be81f8589bfd83805114fd2f6a97664da678a36fe75c315522624b684c2b",
+            "scaled_error": 1.0308432144273308e-07
+          },
+          {
+            "hash": "f9aa146869b244ab7e99640ebce188050e0e52b14b37146afc89677bc3559ae1",
+            "scaled_error": 9.785610527003221e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 192,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "c7464b21aedd146d5de348d9ad597d566912bb59673b5662fc80097d46b3f0cf",
+        "records": [
+          {
+            "hash": "0faa54fac7d5600d5d3b93829b94f23a6d5e0b6fdbc313863f39b693e7212b24",
+            "scaled_error": 8.92019829633204e-08
+          },
+          {
+            "hash": "4206423086e555c13b9939308cf36e1e8bcd9b246d7a7f763876d52e0f5694e2",
+            "scaled_error": 1.1458170769753577e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 64,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "a796f669fb8f243544f72b9bdccd8518979d06094739a7257ef467d85d8bf7f8",
+        "records": [
+          {
+            "hash": "4bccd6e4ab4b1f03a7bdab8139b961319592149cba96153fa92b73516c716f5d",
+            "scaled_error": 1.215085636399905e-07
+          },
+          {
+            "hash": "33865ab0edb2efb8dcd5b1a8db2de0882d32fa911c1d20c3ac0ad6c53c2915cf",
+            "scaled_error": 1.0550202498347628e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "3bd5a64b3c78ca3547123ed23af06eeb65bc305fafe2dab2419c2d2ca98f77bd",
+        "records": [
+          {
+            "hash": "30b2896d9cfdb65649691ddc00b10d0732a96771a345262f3fe1596912dc60ef",
+            "scaled_error": 2.1865980870393106e-07
+          },
+          {
+            "hash": "c90e617f9ad70673afea4d8944a24f615382a6f88a29206444cc0b8732a67f37",
+            "scaled_error": 7.821912628719565e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6f7f7c8705b23ec6ea2bfccf67d3805f55f05c1248a01a9ed057e29404418873",
+        "records": [
+          {
+            "hash": "7fee385b16aa9dd479157ed1d921d0f4ee056157903e9e4d007d73877345e3e3",
+            "scaled_error": 1.1438279520433331e-07
+          },
+          {
+            "hash": "699538518e9a4f45754285d0072d41fd84a6e3bce7a70dc3815bdc7fbd7ae1a8",
+            "scaled_error": 8.120967793713919e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "2e858e255f58da508bf1cf5112cf7dcc4785d5ed9052084d2667f153b552a18a",
+        "records": [
+          {
+            "hash": "1ae26c53e0103dce6af116de9653e0beca66f6202ecc2ded62d2975fa0778164",
+            "scaled_error": 6.206392114253457e-08
+          },
+          {
+            "hash": "3bb17c6a3d7d8ad97627f1539f51439539e7314731f935902afcda4868c9fa17",
+            "scaled_error": 1.2641277808617242e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6c910ae1f73885dfd58b74db818b710971774aaa18f68c3add984758c418a6b3",
+        "records": [
+          {
+            "hash": "00c52d89a3e139ab45f026d86a4664354efc28c537a7fc859a0b0c607cc1c69e",
+            "scaled_error": 6.756141452267164e-08
+          },
+          {
+            "hash": "6d2c30afb1c5dabfe49e7c82d67767e8b7cac33c4655d26063320e6bcdda130f",
+            "scaled_error": 9.33714624254819e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "750b81cc76314f9d5fbb5b30df37ce918dc1f813a8f83afecf24bdbab93c9019",
+        "records": [
+          {
+            "hash": "3ac212f2aa833bb0678203bc9abab3a8feef7aa91d2b27891f9431c684b758e3",
+            "scaled_error": 1.186269833547859e-07
+          },
+          {
+            "hash": "3e083515b1ed68931e428a54204ec102ed65b767af777184fa60e47834ebeaba",
+            "scaled_error": 9.330941109026351e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "ba13e996d345dbea6b68d50f133c2fce706249841a11f0b34e1a6424fb834d67",
+        "records": [
+          {
+            "hash": "c4662bcc94e7044a56c3ffdbb9375ce3a94bd1f36660e2f8808bbc7782e256c5",
+            "scaled_error": 6.568072071592558e-08
+          },
+          {
+            "hash": "0deb54d999a566f046d344bd4d9bcf825c86a94ed57b55cf233647af106737b7",
+            "scaled_error": 9.519925466231698e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 384,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "7cf3749a187358b6f0fcad9bb446d89b499d0249d22c60bc4ee336e0cc104af2",
+        "records": [
+          {
+            "hash": "76e70310f92db8c7bcef35c0d28e3eaad509f0627a4fafc92b9ea23bef869b8b",
+            "scaled_error": 1.9350537914823316e-07
+          },
+          {
+            "hash": "5c00df845786ab7206f2e393830255cfae0c4afff1d6544be6b39043f33a866c",
+            "scaled_error": 1.323954617100118e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 128,
+          "k": 128,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b5730398d5eed07b11fdeec176d5cac53bdbb7abe1a3a161f1ab8e3bc31957d6",
+        "records": [
+          {
+            "hash": "ee4e827be61d56650692e2870cadea9d3c31720fae8735e61153b895a93ef2d9",
+            "scaled_error": 1.2945917104298905e-07
+          },
+          {
+            "hash": "860844e377f34d4ee2ba4092cd3c04b0f6043ca4e88eb5393a19e1fefeebab73",
+            "scaled_error": 1.757055745112575e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "547b314f96c8c6cdb9be4ef3118443f8d232d01ed9b3f3e7e5f49a18ff36b59c",
+        "records": [
+          {
+            "hash": "7602b55a69792ffb0c66933035333292a8f762dec190f7eb393622316d5cc376",
+            "scaled_error": 1.1144990239426979e-07
+          },
+          {
+            "hash": "174f6b55b4752f9094b063f77d5d5da5c5e7c07133f728a760dae445533648e0",
+            "scaled_error": 8.173876869526114e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b9bbc9e7801893d506661509db16222fbfcc85e81a3cf8e503c0910cff7d37ce",
+        "records": [
+          {
+            "hash": "6dad8e6953613885672473c6626e2d5086f71e6921ef322e95e3ae84e5aac217",
+            "scaled_error": 3.048793108041494e-07
+          },
+          {
+            "hash": "c202c92cfdb4ac872633555aa3576c1fbad4af2e385de88e0d043c8db6f5edfe",
+            "scaled_error": 3.3504608161599417e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "31ab1b4c1e5962079520c5ac67daadc0730c853d16893c2e8be15f031c493376",
+        "records": [
+          {
+            "hash": "9bf2e2c5ef7454817953ccf93ce23a67c0221c0814d6dcb46830b41aaf8d9199",
+            "scaled_error": 4.542812577341352e-07
+          },
+          {
+            "hash": "a649254851298df76246c7956c4bebaf3b80af774fe239d40c56a3b2b961dcf5",
+            "scaled_error": 2.1077420756861397e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "37fdab5e475e9422d0922213166c3931d498e0dd21c7726d75cf3bee4277fc54",
+        "records": [
+          {
+            "hash": "593162f9bd1edee3020bc399ec2536612f6ee848c3eb3500c1d28e86ff5db919",
+            "scaled_error": 5.7993175537263577e-08
+          },
+          {
+            "hash": "e997d7f7a4f233f2565e323567999ca7ec97aba903fcd32fe70a9c6a6b32bcd8",
+            "scaled_error": 1.1007777565274289e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "bbff2db0735194cf3e897ceb569f8827491b30e9b7452866e55aa136bbcb3f07",
+        "records": [
+          {
+            "hash": "5f98a6aa31942ffc840105de23b2fec4da5708cb02f7e75c8821609c2bac25c9",
+            "scaled_error": 1.645335568055887e-07
+          },
+          {
+            "hash": "72e45e6985af7d25aaa3081362cf165990190178f3790e6c0717c189047b214c",
+            "scaled_error": 4.283651488192606e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "f4f4f4bce6440246ae538f1d507d1a19c5c277fb042afe0334fde9772cb09108",
+        "records": [
+          {
+            "hash": "c5512ede7bf9d99ce846f41d6820003642f90e2cd466084ec5ede725c18dc555",
+            "scaled_error": 8.922767526855535e-08
+          },
+          {
+            "hash": "01f3a60d832750f509bde0a2d98aa4d6b9bfd896f921dddd7622a3c6bae847f1",
+            "scaled_error": 1.234419336055161e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 768,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "6640a922b628710e55788d678584db6199a1fa56301143ae703b39827c8c656d",
+        "records": [
+          {
+            "hash": "4da04ae127d3c1f78d6f43fbc70ff96c774f12fd080dc69795be4693eadb3296",
+            "scaled_error": 2.8289894773735204e-07
+          },
+          {
+            "hash": "633df80b696c32c8e112be8cc93086e8e5cf5e5ed8219e62126c9d9fe775be38",
+            "scaled_error": 3.001461868276796e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 256,
+          "k": 256,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "4a4392d05bb7c4d41857e47a956ef0ba539462b9cc8caceff23ab412624ec43a",
+        "records": [
+          {
+            "hash": "395a7358c552546df396881e2c2cca1ad5485c3cab0ac4b5fb060d46a3fb2023",
+            "scaled_error": 1.4594249075303418e-07
+          },
+          {
+            "hash": "a945432b965c4d9dcdb0270ee692e2407d2e7f63c7e1eee2adba360b1a7319dd",
+            "scaled_error": 1.4444040981335673e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "fa6e33dd24de9587c38027f15c2a515bccf84568a81536262495f7700f96d9c9",
+        "records": [
+          {
+            "hash": "edfcaecaa3c5e6f9cd09ae0707ded30fe4166933848b72493fd784b970669a6e",
+            "scaled_error": 1.52487303444888e-07
+          },
+          {
+            "hash": "4555f1188faa46ff315e1d9ed5b5e6461a432498f22e2c738167bab78ebe2c1d",
+            "scaled_error": 2.7474901588479343e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "a29876223d900595e11eb2cb79f4021fc872d02cfbde4aed5e538970843d8b60",
+        "records": [
+          {
+            "hash": "6f7606e9f73feff99d4aaa45e819df55bce9e6772d022039069c8e7464468f7d",
+            "scaled_error": 6.734548337899755e-08
+          },
+          {
+            "hash": "8964a2b4b8097e47d31bfd69d43b4201dfd1e5e85c6d4528d7441cc528e466eb",
+            "scaled_error": 5.153596516329961e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 12,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 1,
+          "level": 2,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "94c4a2c448603ccbb4f01f6595bb58edec5dc7fa4e90951972c6f0bffe79b1a2",
+        "records": [
+          {
+            "hash": "24636da98f9feb5768caf76f508ebd3d3dbee9d2967d00243005703f78777099",
+            "scaled_error": 2.392972235245019e-07
+          },
+          {
+            "hash": "81358ce5008d92154d41c8b10de93450aaf762c0e763221f8cfea7aebf05ead7",
+            "scaled_error": 2.0129092241452168e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 36,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 3,
+          "dynamic": false,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "b66febb84d990c36c84acec3a42c15221faa6962251e5eed178401f2d8b8297a",
+        "records": [
+          {
+            "hash": "8435e7484aa750f6673a1f2f48961ddf768bf5657d55f64420bad2fa67d37550",
+            "scaled_error": 1.8191213692900187e-07
+          },
+          {
+            "hash": "07b7c4da390edfe732133ce2c748da51aeda40641bbb0b3557a228c655187208",
+            "scaled_error": 2.2005836398995127e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 60,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "30da8b51a3927f2ed93dbe570422dd5762b9c943a8d1e955735a49b1f7e54b28",
+        "records": [
+          {
+            "hash": "ebd478566336d619e75741da173339d207efee8997402720a1723ecc42f1faf2",
+            "scaled_error": 2.115146434017667e-07
+          },
+          {
+            "hash": "3c96df59102f5d5a2bde3460ca0941c88c93e64ffacd40ff5d14fe2b1c632956",
+            "scaled_error": 2.729801273607438e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 100,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "c7bfadffc6a5154388f73f832adaeee9edca3be601b76967ed7e4834551a1675",
+        "records": [
+          {
+            "hash": "7e637d893e7495ffcaaf1136f6e7ce06ebd034aed27ab6b58ba668b84a143f74",
+            "scaled_error": 1.9739962687966648e-07
+          },
+          {
+            "hash": "94d13a8b9ea9573e74615927890a18f1da07f1aa649717623428e301c95463aa",
+            "scaled_error": 2.0648896050615929e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 1536,
+          "n": 128,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 3,
+          "level": 2,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "099eb14db53deebd45198dc53a369c21cf3eafbbc9e6bf3b65e06c3b98464758",
+        "records": [
+          {
+            "hash": "6c2a1bf140b2d803e07058dcdd1a11b4aa2660a2f7f0e87871a0ac31249a138a",
+            "scaled_error": 2.4444906421489235e-07
+          },
+          {
+            "hash": "ea6623c1c7363e8d515431aa600c00146d3e5c831df330044284d498d7d9bdac",
+            "scaled_error": 2.634231856200099e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 512,
+          "k": 512,
+          "n": 1024,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 3,
+          "level": 3,
+          "dynamic": true,
+          "fast": true,
+          "panel": false
+        },
+        "model_sha256": "62e4d8e38a13d3f4cf41dabe14b159c86324d0902c90a7940718a981d956b85b",
+        "records": [
+          {
+            "hash": "36f0073e4b443161e0cd319eb7c10acc6fcb404895d0dedeceab492aa742d712",
+            "scaled_error": 2.1304805324207828e-07
+          },
+          {
+            "hash": "baea670d9d33fa8bde78f7bb4b6696c76d39d748c11bca199d1ad7d6342c3392",
+            "scaled_error": 2.5846682028574203e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 2
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 3,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "6f4eef034b79587a4f6bc6c1e3e7c310a7bc2be4561c826252b9669328dc72a9",
+        "records": [
+          {
+            "hash": "3793897419b3e3cca8cece9882be11736ec0504dadfafd7cc2a71b485a5f8c4b",
+            "scaled_error": 2.7311779485198464e-08
+          },
+          {
+            "hash": "6cf84de0a422b4958c672654a7933a2c99a356967034d86f1c8ad9b4b4fbca5c",
+            "scaled_error": 5.1237888053538136e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 5,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "b5d2c56bd7a582a27242a7ee7278728680cecd7cff478ed2652b172b5e254b47",
+        "records": [
+          {
+            "hash": "6b054e1634281599e9ef2ba272ae46c71652d66c2c02937e7321d1943671bb83",
+            "scaled_error": 4.440541788669363e-08
+          },
+          {
+            "hash": "a35fdc9914be899872c760602dc1bcbc3fa79249f2815d8d3a6ee9b60818f5a1",
+            "scaled_error": 7.67232109873059e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 10,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 1,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "e57e5f5777bbf982d55cca32b23a393274d6050923af06cc356312cd9184fa77",
+        "records": [
+          {
+            "hash": "f19c99f23d0b8e83168847cae22087ac691e1f0768b8671545d0b8164b103f62",
+            "scaled_error": 1.0853020655277755e-07
+          },
+          {
+            "hash": "62a3fbcc8ac44ccc83b313d3fa3e70eb2c230e325718895e0b6d5be3ded2b77b",
+            "scaled_error": 1.281584995220955e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 33,
+          "n": 16,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "a72461dd25227aa20641ea94a394e18dc890a63cbdb218ad51e6f0b0e9f86a5e",
+        "records": [
+          {
+            "hash": "0a64bd1036fe654a21921e7ac618a984700f2f340c6d0a64834167b6252c7ff3",
+            "scaled_error": 1.3820452703928345e-07
+          },
+          {
+            "hash": "7428bea0d92f2a26dc7c32617c75b3661930f78f1744c6f891aaf8c62f69ffd8",
+            "scaled_error": 4.4565227103529626e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 95,
+          "n": 16,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "5ed340fb8359b1bafa618910aee45a53536519365ec978dfbbb58074991a4c2c",
+        "records": [
+          {
+            "hash": "939290a8d325d07abc8690512ad0e8211a3b579b8a9729708597c067a213fd03",
+            "scaled_error": 4.9623890248754425e-08
+          },
+          {
+            "hash": "2ac43b18719a29cb79c4544499795b8eae913d7ef4a811ab5deb44050e89c053",
+            "scaled_error": 7.658057436699437e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 31,
+          "n": 8,
+          "m": 1,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 1,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "fab99ecaef9cced575a0ec95ff247564c33a4fb7cd08e04649d0a3886eec1065",
+        "records": [
+          {
+            "hash": "d8763043c42cadd53b10fdd895e41d37cab23021f03e4bd4fc66bbbe50338da0",
+            "scaled_error": 1.0448826853334322e-07
+          },
+          {
+            "hash": "e86290b9139a3699e5dc793be81b127cdf396d51cead801594e16a80f2e3ecb0",
+            "scaled_error": 1.1216171731139096e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 1,
+          "n": 4,
+          "m": 1,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "eb1404b6537238ff0d4265b7039c4360f3799d9671f0a1c869ae662658ee5beb",
+        "records": [
+          {
+            "hash": "19771d4485ad6003837b727c69bdfc43465d3a21c534e9417e8fff4b112f979d",
+            "scaled_error": 6.933888419371812e-09
+          },
+          {
+            "hash": "abeb7312593aa56c028393f830c2c6d37c93cbf34de18d2e2006b5e2b4b888af",
+            "scaled_error": 2.6956652234735517e-08
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 20,
+          "m": 2,
+          "bias": true,
+          "zp": true,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "44589483d74a619dba5737f0b813eedd01dcf5495806e0fd732c22f5d6e38cba",
+        "records": [
+          {
+            "hash": "06e52858dafbcbaa985750ad7bad97d49f2fb155e2d2ef00a74b894fd1f57f71",
+            "scaled_error": 2.0026438982041375e-07
+          },
+          {
+            "hash": "466c020bf0d0cd964f623e18c1b49b2834ed3903e1cc6799742eaae92bb6d5e0",
+            "scaled_error": 1.8869863557055214e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 96,
+          "n": 12,
+          "m": 17,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "0612b3b423110dbe8d4a5036d872f4c34baf480fa68019e5db3ea4544b0d6163",
+        "records": [
+          {
+            "hash": "75868942074911a4f19c12fd29b003ccc1c36c35c418ceb97602daa6ac8c01e1",
+            "scaled_error": 2.1696981587623066e-07
+          },
+          {
+            "hash": "6f504c7d6a07b3e4e7d58fa162a8cb1e2ec060e05af436193874b4e6ff0818fc",
+            "scaled_error": 3.2066436619685863e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 32,
+          "m": 1,
+          "bias": true,
+          "zp": false,
+          "threads": 1,
+          "level": 4,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "bda351748b792083f6a2c407a14cfed79435866a77a6a6fa5060d113bb51d661",
+        "records": [
+          {
+            "hash": "e93c0b2450d424634729bf1d0545e361bd7c0cfae34d8621fbd00a02bf782e5e",
+            "scaled_error": 0.002976284903172552
+          },
+          {
+            "hash": "eaa0565bf2a6bd50ce176d30fd94ac4a552d82aca05b7844b57cdf0bc7612d37",
+            "scaled_error": 0.005479656360316534
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 512,
+          "n": 32,
+          "m": 1,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 4,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "b60aa9e1412990f438cf9a332ddae012a59a46c4a3f3fab44cc79df30b0c9f8e",
+        "records": [
+          {
+            "hash": "c75361352ffed1fb59c310705d04215ed43cad91300f2facdc48a4370b2a3256",
+            "scaled_error": 0.008097688734503467
+          },
+          {
+            "hash": "5dc549122fad1d2e15585f61e1e3ade20387f5f5041d1edeed681c16b336ddc7",
+            "scaled_error": 0.003814469328035305
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 16,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "96f4407ff3659522e0bca1c6b8d7ae28e59170dc2a87f6623b18c3993c4a9d9f",
+        "records": [
+          {
+            "hash": "61281c4bd0d68a68712dbcff6cda3e6bff57aca820054c80550087c3df90b4e5",
+            "scaled_error": 3.0123493542786473e-07
+          },
+          {
+            "hash": "7c1985e9e252cfc0f057df4b5e9948691285cc96eca94ca4e8064a364eff6fc6",
+            "scaled_error": 3.0800468657561284e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 16,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "7a2f91b4cf7609c37a18b5bf2fe6fe21f913037ff18c7bef0c22df6ecc84389b",
+        "records": [
+          {
+            "hash": "66ed103b649f14f7f789afce2e13cf8c63641b167ae6a161c0496ec4639395c2",
+            "scaled_error": 3.320727730422498e-07
+          },
+          {
+            "hash": "04ff0297cdefa6092b944525437a9ec00a82a8720d18ae63f7a57527ee39b57c",
+            "scaled_error": 3.5573220422517807e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 17,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f4a8dd278268ca10138f2cd49e5f78ba41159a514920341277de942a2ac35623",
+        "records": [
+          {
+            "hash": "aa67fbeffa38a66d8d0fd65d5ff6f4060246697a31368f88b6cbf55bc18ce72d",
+            "scaled_error": 2.74460679770219e-07
+          },
+          {
+            "hash": "8088f0a357428886c565d44f228db4d5b9299bef3e752b0df5bc61c43d99b357",
+            "scaled_error": 2.910491353309266e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 17,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f5effc94f9573acbd6e7e432000d2b732f7b4a88f57a9bc60928616e2bee631a",
+        "records": [
+          {
+            "hash": "22f27946c1fd3d4fe6b6b347464b4c6ed525f03c5f8b88613c868162cc6fef6a",
+            "scaled_error": 2.8142863122481447e-07
+          },
+          {
+            "hash": "05236b00fe8971f6e8ee4301cb04772a35c50454c7a8cd36905b73bf89b61bfe",
+            "scaled_error": 3.5725627552066967e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 768,
+          "n": 3072,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "040d99d0ae0b6424913375a72d85ff8ecfc13311ed5b06aab4488dcff8ad2ffd",
+        "records": [
+          {
+            "hash": "c7f168ced44df8dd474221db19b29e94caf45a1ebcad602a705410e6314a9e85",
+            "scaled_error": 3.2769938318926145e-07
+          },
+          {
+            "hash": "d5aaac851abce3256b8529c610519f0e11304c4e0aad40308606286c440ff8c3",
+            "scaled_error": 3.19553552484112e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 768,
+          "n": 3072,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "d0e347a2c639957ffbc99c59075f0c8ffd038c62e5fc4ebb8a4712b94c6019e1",
+        "records": [
+          {
+            "hash": "b6c82308152008f5c987b2bce2fd4d9b6e866b1d1c136c44cc8e0a9dc2297ccd",
+            "scaled_error": 3.09477203575146e-07
+          },
+          {
+            "hash": "d8657f5ba6827d1fbe94693cef45f893ae5465e285233c79f2844c2de20b441a",
+            "scaled_error": 4.2283259255351783e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 3072,
+          "n": 768,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f97db9965d87e776576e337302da7553bf577c438041dc043db8a71bdc695e30",
+        "records": [
+          {
+            "hash": "2b2db3a4bc26dbc128a32c667c4e9929d2d3cc90bf26087e2fff2f7f0297e549",
+            "scaled_error": 2.457086612932801e-07
+          },
+          {
+            "hash": "ff7451664efde6263d2f3bb6f43a0a0b6a308e1d6456a5621d941a2ae3b71e88",
+            "scaled_error": 2.446598145861879e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 3072,
+          "n": 768,
+          "m": 197,
+          "bias": false,
+          "zp": false,
+          "threads": 6,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "bd225d3165ac279f7fdeb5bcdbce6f2a749c5b6d455c207e7ac0a7d00ed66305",
+        "records": [
+          {
+            "hash": "1f38923b962d28164c2ee2dac4992a9fc40c8b3fe895eba3eaefa1ed040c340e",
+            "scaled_error": 2.901616962787215e-07
+          },
+          {
+            "hash": "cacd4eb3f2a2ec94c9ae9f28994bab3272e053969f27258012fbe7ee6097d36a",
+            "scaled_error": 3.0695831292584747e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 384,
+          "n": 384,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "93c3e3f305e721cd30e426d031cdf59d6984bf4f6377755163e2023f0cc12db0",
+        "records": [
+          {
+            "hash": "45f4d64c0e62e1085875eaf95079d4b7e7b02dc67a60909d9cef321a4c580cdf",
+            "scaled_error": 3.5285115676420837e-07
+          },
+          {
+            "hash": "483ae70661a60c0b0ed5473006c6f8cdbfe9a71425facbfaf8aab49fd85f586b",
+            "scaled_error": 3.558246665921389e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 384,
+          "n": 384,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "f031d274379a9dafbede9073520d0b7b5419620516f5cafee8bdc102534fd2c7",
+        "records": [
+          {
+            "hash": "e6cd058cd8176ee31144b88e60a10017d4b2f35287bbc3ec4fea6398ed739288",
+            "scaled_error": 2.8889401098908183e-07
+          },
+          {
+            "hash": "d291ffd34204a8209cf9975faabf6523ba4f65fda7153b54fa465eac94e1097d",
+            "scaled_error": 3.3629585910297573e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 127,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "61b4f8e70fb79f487e3705ba0c25e1b229e072c9336ac40ba6b66af25013cfcd",
+        "records": [
+          {
+            "hash": "e8796c62f92ee75ad7313344d76e8fb9a4e231a5ba5f179b5a4d965126f834b4",
+            "scaled_error": 3.165324749404163e-07
+          },
+          {
+            "hash": "1fd39db404d42fd1c3a05be76acb5c0116905e17d7477d39cb07dfdf928e4c84",
+            "scaled_error": 5.905070770745879e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 128,
+          "n": 128,
+          "m": 127,
+          "bias": false,
+          "zp": false,
+          "threads": 1,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "c4df6bb525d11c8e2b9310e729f47ab1956a7fde4cde2ae7ef2de3c8a1fcd7a2",
+        "records": [
+          {
+            "hash": "4d1b3b027a1727b753ab62e010a36ad938585b56ce75d1def6f7d68aa8ed8273",
+            "scaled_error": 4.954288554118066e-07
+          },
+          {
+            "hash": "9d3218e9b6c98252aec53b930649b0f24666894f0d0199196c0f82b750ddc21f",
+            "scaled_error": 3.047904980815794e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 2048,
+          "n": 2048,
+          "m": 19,
+          "bias": false,
+          "zp": false,
+          "threads": 4,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "fe6310accf9e913e5e08e1ed1018f6375c4a9679827417e3a77a744176d97164",
+        "records": [
+          {
+            "hash": "4c45e960150d3d4183c3fc8e330a2609e0734d06d663db1c02bedbf231b5334f",
+            "scaled_error": 2.6892883990962644e-07
+          },
+          {
+            "hash": "7bc55221223a50b847d478916653cbdd53e5db210a9a81c3d71b554c62bf76b7",
+            "scaled_error": 2.7731497389100007e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 2048,
+          "n": 2048,
+          "m": 19,
+          "bias": false,
+          "zp": false,
+          "threads": 4,
+          "level": 1,
+          "dynamic": true,
+          "fast": false,
+          "panel": true
+        },
+        "model_sha256": "56b5a42898216f5be09409a8f3712154e8eca243a6f450562070505e3864cdfb",
+        "records": [
+          {
+            "hash": "45e8799cdd13e52efe5e6d3aa22baf64b432142325b1f0b254eca838e0ce80a8",
+            "scaled_error": 2.955219409474573e-07
+          },
+          {
+            "hash": "960b0e1aa5aebe0e6645596e25757497c60fa56cad99db297cffe690676d3158",
+            "scaled_error": 2.9484912079646403e-07
+          }
+        ],
+        "panel_calls": 2,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 255,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "da64b17a1ff152777b8ae627cc18468760ac642c9a759883b1a7d45899bdc8ee",
+        "records": [
+          {
+            "hash": "a19a11cb77b84d2cfef9f6f0bd862cec07792733d776766017a823c02877c004",
+            "scaled_error": 3.001337127781401e-07
+          },
+          {
+            "hash": "1a5309d9a6e7c1ac6aa01557e2f2844ec60100fc58d198e66478e41ca8a61a40",
+            "scaled_error": 2.995096457316123e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 288,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "357975e67c78f15c354ee5c67da58e00df1ae089ce79e81450f1b8344ea48700",
+        "records": [
+          {
+            "hash": "b6fea70ec3d2b9c9679f3ea4a43777eb5bb9bc1f296a67a59af91266db9a76e4",
+            "scaled_error": 3.482568850732819e-07
+          },
+          {
+            "hash": "a6db35a8590ec5d8cdcb135451868ed987b7f5f7ce2490e8b5b4409260054527",
+            "scaled_error": 3.467524922985644e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 240,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "90b739a8cba26532e84428daf149862637f718df4f20bfd1d56a72039f2588a4",
+        "records": [
+          {
+            "hash": "cf4322fdfab29520477fc0a8e7e7c4f8bac34d7bbd795e955893a28e8b6dbcdd",
+            "scaled_error": 3.078879060995004e-07
+          },
+          {
+            "hash": "3308db43b5a6d66af10d8912349ee17ab73606878c41dbdfff5030d0f755b0ba",
+            "scaled_error": 3.5429043827513375e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 260,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "399b861221e1b5262e5b26a2764353103e5cd1fd38931d3ed6eb3376d23e3b6b",
+        "records": [
+          {
+            "hash": "bffee8d180bf7e3667c3aa3acc20c7e6454a0d980035c16a692f1f820d7c7958",
+            "scaled_error": 2.620844679651913e-07
+          },
+          {
+            "hash": "c3ccd93740471f7e0b5defb90ca54afb8bdca0ed48ff1742ddd40a5063440536",
+            "scaled_error": 3.1470321319209404e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 64,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "8640c44a1fc3b0997bff52a588ba23d571d19bcf18f5a93d70a8db653133a93e",
+        "records": [
+          {
+            "hash": "4e590e89d31cbc2e6604aa228a208eac630984036c76413d7e7fe714657d204e",
+            "scaled_error": 2.8256385992327833e-07
+          },
+          {
+            "hash": "20f22490ea61539dd51bf7d30def7a1a9a9ebb81c5bd75f7a89ffcf3fb13f801",
+            "scaled_error": 4.0648783438733495e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 16,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "2b4112049c11acb873289d69b49ed557fadcc6ce98f169fe057787fda859f58c",
+        "records": [
+          {
+            "hash": "80d26bce94b13504e7ad7e2a3b61f987a6af72d257d693e219607cf9032d4825",
+            "scaled_error": 2.842787490299971e-07
+          },
+          {
+            "hash": "39eff3b9514d438d1cea28c37036bb34b7d1b1d333b80f6a025f275a63c8f17c",
+            "scaled_error": 2.948137891083804e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": true,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "994481f7f8eb90eca55b167fb740c1c49706b21a1c04312f67717ab80c9a6b36",
+        "records": [
+          {
+            "hash": "95829333c7f6180a8d5cc1a4d6f37bbb1be04f4339a1349246fb6dab9735ceee",
+            "scaled_error": 3.0421394086907507e-07
+          },
+          {
+            "hash": "77969a582f9462bc5d9fcbf77b35a12b5bd70e473fccb70841ed28156f5bdf81",
+            "scaled_error": 3.065513356075476e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": true,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "24994cb9766f1969b89222f7006f20aec48d7c515f74b5a58aff3457a9b4a690",
+        "records": [
+          {
+            "hash": "6acbf46e28b88cbe30bd98fb2feeed48f710789109f4411cea0148a168d0c3e2",
+            "scaled_error": 4.15064846878503e-07
+          },
+          {
+            "hash": "dd8ae4c16f5ce66d9e1fb779da8d61348445c9d96af8d0453a81ddcb8dcbcd02",
+            "scaled_error": 3.2708741299913384e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 15,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "a2d0ba085bf4745dcd6a482f26bde627c327125b80c877a71dbfa48e9e08f14f",
+        "records": [
+          {
+            "hash": "13b21b8bed7c8a0954bb014e683fd79e912fcabe96d6b6533873f22f0215c677",
+            "scaled_error": 3.7462836035671765e-07
+          },
+          {
+            "hash": "1e62fea98ed1e5222117978eeb44071f23ecc388ff6c72c1165f8b91e1ebb432",
+            "scaled_error": 3.0389847187064465e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 256,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "41b12ab68c1a657082b0b33cf6832867c158ca581c33209643267472139c1bba",
+        "records": [
+          {
+            "hash": "e79184010677f9e3c015e2f7415645db355a156e36839b5f74cb655604c502d9",
+            "scaled_error": 3.449165443913483e-07
+          },
+          {
+            "hash": "a90f99debb870457eb897f6919727e930066c7611b52a88dd2d61e9f37835e4e",
+            "scaled_error": 4.698091486469904e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 3,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "dd6323b3f951901df23e9b071ad88d92f1a3f14950f8321ac6cfe08b5f716708",
+        "records": [
+          {
+            "hash": "93b9b7b89a6bb8509fbf3ed7a7a87e48e71382f8678319fe1463c20d06c8bc5b",
+            "scaled_error": 3.3300709560534066e-07
+          },
+          {
+            "hash": "c0693bf963c768b0621fe57f44b582848e5d5671424daf885e6aac3ec5c17d2c",
+            "scaled_error": 3.3516496132828577e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 256,
+          "n": 256,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 4,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "f149a1976e5ec356841f9ee535cbf201a4040cb3d23a1da508ab25705c606aba",
+        "records": [
+          {
+            "hash": "16b81fb8e995fc018753cf90c4931d0654f2238d17d3a9646ba7bde4ed324540",
+            "scaled_error": 0.005031155739439293
+          },
+          {
+            "hash": "cb5f213ad0883f070e0a09fd41df9ebeaa6ea0c2ee44fbd7f99ce7adb2385c3b",
+            "scaled_error": 0.0056096496969172596
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      },
+      {
+        "config": {
+          "bs": 32,
+          "k": 2176,
+          "n": 2048,
+          "m": 31,
+          "bias": false,
+          "zp": false,
+          "threads": 2,
+          "level": 0,
+          "dynamic": false,
+          "fast": false,
+          "panel": false
+        },
+        "model_sha256": "86f4e4116675432ac308b387ff0957d968d93249fe4a6e81041800917d5c126d",
+        "records": [
+          {
+            "hash": "8fc4271cce40c387923f3481179619341d42a542f4143af74b65aeeffe5e1416",
+            "scaled_error": 3.0247331581210453e-07
+          },
+          {
+            "hash": "d0c629984555d3b23eba30afbe941ce3f4a72058bc0859239bca5fdd8480a6c6",
+            "scaled_error": 2.1996933219977949e-07
+          }
+        ],
+        "panel_calls": 0,
+        "fast_calls": 0
+      }
+    ]
+  }
+}

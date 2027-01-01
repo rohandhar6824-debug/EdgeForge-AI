@@ -1,0 +1,103 @@
+diff --git a/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc b/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc
+--- a/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc
++++ b/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc
+@@ -41,11 +41,16 @@
+ // partial sums and final reduction as MlasSgemmKernelM1TransposeBAvx.
+ // Separate rounding of the two products and the addition is intentional.
+ // BEGIN W8_GEMV_KERNEL
++// Specialize the common symmetric 32-value case at compile time. This removes
++// variable block bounds and zero-point loads without changing FP32 rounding.
+ #if defined(_MSC_VER)
+ #pragma warning(push)
+ #pragma warning(disable : 4752)
+ #pragma float_control(precise, on, push)
+ #pragma fp_contract(off)
++#endif
++template <bool Symmetric32>
++#if defined(_MSC_VER)
+ __declspec(noinline)
+ #elif defined(__clang__)
+ __attribute__((target("avx2"), noinline))
+@@ -55,6 +60,11 @@
+ static void W8GemvFour(const float* a, const uint8_t* weights, const float* scales,
+                        const uint8_t* zero_points, const float* bias, float* y,
+                        size_t k, size_t block_size) {
++  if constexpr (Symmetric32) {
++    block_size = 32;
++    zero_points = nullptr;
++    bias = nullptr;
++  }
+   const size_t blocks = k / block_size;
+   __m256 sums[4] = {};
+   for (size_t block = 0; block < blocks; ++block) {
+@@ -381,6 +391,9 @@
+         nbits_{narrow<size_t>(info.GetAttr<int64_t>("bits"))},
+         has_g_idx_{info.GetInputCount() > InputIndex::g_idx && info.node().InputDefs()[InputIndex::g_idx]->Exists()},
+         has_bias_{info.GetInputCount() > InputIndex::bias && info.node().InputDefs()[InputIndex::bias]->Exists()},
++#if defined(ORT_W8_GEMV_AVX2)
++        workers_may_spin_{info.GetConfigOptions().GetConfigEntry(kOrtSessionOptionsConfigAllowIntraOpSpinning) != "0"},
++#endif
+         force_fp32_{info.GetConfigOptions().GetConfigEntry(kOrtSessionOptionsMlasQNBitForceFp32) == "1" &&
+                     kQNBitForceFp32Supported && std::is_same_v<T1, float> &&
+                     nbits_ == 4 && block_size_ == 32 &&
+@@ -478,6 +491,9 @@
+   const bool has_bias_;
+   bool scales_are_packed_{false};
+   bool skip_prepack_{false};
++#if defined(ORT_W8_GEMV_AVX2)
++  const bool workers_may_spin_;
++#endif
+   const bool force_fp32_;
+   const bool prefer_lut_gemm_{false};
+   const MLAS_QNBIT_GEMM_COMPUTE_TYPE compute_type_;
+@@ -1959,9 +1975,9 @@
+   // segment per worker so the unpacked reference also uses 128-deep panels.
+   if constexpr (std::is_same_v<T1, float>) {
+     const auto rows = static_cast<size_t>(helper.M());
+-    const auto level = Info().template GetAttrOrDefault<int64_t>("accuracy_level", 0);
++    const auto level = rows >= 16 ? Info().template GetAttrOrDefault<int64_t>("accuracy_level", 0) : -1;
+     if (nbits_ == 8 && compute_type_ == SQNBIT_CompFp32 && column_wise_quant_ &&
+-        (level == 0 || level == 1) && block_size_ == 32 && b && scales &&
++        (level >= 0 && level <= 3) && block_size_ == 32 && b && scales &&
+         !zero_points && !reorder_idx && !bias && rows >= 16 && rows < N_ &&
+         K_ >= 128 && K_ % 128 == 0 && N_ % 128 == 0 && N_ <= (4u * 1024 * 1024) / K_ &&
+         helper.OutputOffsets().size() == 1 && helper.LeftOffsets()[0] == 0 &&
+@@ -2004,11 +2020,37 @@
+       const auto* add = bias ? bias->Data<float>() : nullptr;
+       auto* out = y->MutableData<float>();
+       const size_t blocks = K_ / block_size_;
++      if (block_size_ == 32 && !z && !add) {
++        LOGS(ctx->Logger(), INFO) << "MatMulNBits: symmetric W8 block32";
++        // With spinning explicitly disabled, waking a pool for a small,
++        // bandwidth-bound row can cost more than the computation. Use the
++        // caller when the packed matrix is at most 4 MiB and each worker
++        // would receive at most 512 KiB. The default pool remains parallel.
++        auto* pool = thread_pool;
++        if (!workers_may_spin_ && N_ && K_ <= (4u * 1024 * 1024) / N_) {
++          const auto workers = static_cast<size_t>(concurrency::ThreadPool::DegreeOfParallelism(thread_pool));
++          if (workers > 1 && K_ * N_ <= workers * (512u * 1024)) {
++            LOGS(ctx->Logger(), INFO) << "MatMulNBits: W8 small row on caller";
++            pool = nullptr;
++          }
++        }
++        // Let workers pick up additional groups instead of waiting for a fixed
++        // partition. Each group writes four distinct output elements.
++        concurrency::ThreadPool::TryParallelFor(
++            pool, static_cast<std::ptrdiff_t>(N_ / 4), 4.0 * static_cast<double>(K_),
++            [&](std::ptrdiff_t first, std::ptrdiff_t last) {
++              for (std::ptrdiff_t group = first; group < last; ++group) {
++                const size_t n = static_cast<size_t>(group) * 4;
++                W8GemvFour<true>(x, w + n * K_, s + n * blocks, nullptr, nullptr, out + n, K_, 32);
++              }
++            });
++        return Status::OK();
++      }
+       concurrency::ThreadPool::TryBatchParallelFor(
+           thread_pool, static_cast<std::ptrdiff_t>(N_ / 4),
+           [&](std::ptrdiff_t group) {
+             const size_t n = static_cast<size_t>(group) * 4;
+-            W8GemvFour(x, w + n * K_, s + n * blocks, z ? z + n * blocks : nullptr,
++            W8GemvFour<false>(x, w + n * K_, s + n * blocks, z ? z + n * blocks : nullptr,
+                        add ? add + n : nullptr, out + n, K_, block_size_);
+           },
+           0);
