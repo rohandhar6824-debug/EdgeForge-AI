@@ -1,0 +1,13 @@
+[0/2] Re-checking globbed directories...
+[1/5] Building CXX object CMakeFiles/onnxruntime_providers.dir/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc.o
+[2/5] Linking CXX static library libonnxruntime_providers.a
+[3/5] Linking CXX shared library libonnxruntime.so.1.33.0
+[4/5] Creating library symlink libonnxruntime.so.1 libonnxruntime.so
+[0/2] Re-checking globbed directories...
+[1/5] Building CXX object CMakeFiles/onnxruntime_providers.dir/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc.o
+[2/5] Linking CXX static library libonnxruntime_providers.a
+[3/5] Linking CXX shared library libonnxruntime.so.1.33.0
+[4/5] Creating library symlink libonnxruntime.so.1 libonnxruntime.so
+4356cbb37324fc712b95c6b3d332ccec0f3fb18c5e03883179497b720da88f92  v2.so
+2448b343e818df88e8fa94419e149b0f779a77c9f6ca2b293af0a15f3b0af791  v3.so
+Both rebuilt libraries match the timed binaries byte for byte.

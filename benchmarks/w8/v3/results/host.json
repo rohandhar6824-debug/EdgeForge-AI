@@ -1,0 +1,58 @@
+{
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "simd": [
+    "avx",
+    "avx2",
+    "avx512f",
+    "avx512dq",
+    "avx512ifma",
+    "avx512cd",
+    "avx512bw",
+    "avx512vl",
+    "avx512_bf16",
+    "avx512vbmi",
+    "avx512_vbmi2",
+    "avx512_vnni",
+    "avx512_bitalg",
+    "avx512_vpopcntdq"
+  ],
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "platform": "Linux",
+  "arch": "x86_64",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "models": {
+    "source_sha256": "35fe34321ea9b1eaa43dfa648dd199903d01d93f97dc2b24fe1d16079ebea957",
+    "native_nodes_by_bits": {
+      "8": 105,
+      "4": 92
+    },
+    "files": {
+      "level4.onnx": "07e10ac8245ce7b822c8480857543d1f1a61d2773f6deaaf3074fdad31c9afa5",
+      "level0.onnx": "b6189e5d761e6f80b2850c98ced3696bb84c11ac2fa49a66e874bc28b8db309b",
+      "weights.bin": "2f1ef5fb09570560806ca43289cda645d63d80341bf87fd80f76b65204a12c52"
+    }
+  },
+  "runner": "9314970a2afd9962a6e67abae12179fed984f05e82a7c1460161ba31c54952a2",
+  "env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MALLOC_ARENA_MAX": "2",
+    "MALLOC_MMAP_THRESHOLD_": "1048576"
+  },
+  "prompts": "150b4968517ca1c679ae13e82dc8fe68382d71a786e7000e73b2378c76217599",
+  "libraries": {
+    "v2": "4356cbb37324fc712b95c6b3d332ccec0f3fb18c5e03883179497b720da88f92",
+    "v3": "2448b343e818df88e8fa94419e149b0f779a77c9f6ca2b293af0a15f3b0af791"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "base": "bdba4a48782f90113e9588cc4894905dac774369",
+  "archive_files": 11923,
+  "modified": [
+    "onnxruntime/core/mlas/lib/q4_dq.cpp",
+    "onnxruntime/test/mlas/unittest/test_blockq4.cpp"
+  ],
+  "patch_sha256": "1cb418608cde4f20dc69b7c772dd496d9a57ee492a4340bc389198ed5adac6fb",
+  "archive_sha256": "ce7a769edb1812362a3e6bc4cf407ec7ae914f72b364563919843a52c83185ee"
+}

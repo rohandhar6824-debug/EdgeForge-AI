@@ -1,0 +1,106 @@
+diff --git a/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc b/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc
+index 553b625364fd715429c94c9c1aa3405c4d2e31d9..0cd25a76dcb4253465c838dd8b7bc641df5c00b2 100644
+--- a/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc
++++ b/onnxruntime/contrib_ops/cpu/quantization/matmul_nbits.cc
+@@ -4,6 +4,10 @@
+ #include "contrib_ops/cpu/quantization/matmul_nbits_impl.h"
+ 
+ #include <cstdint>
++#if defined(__linux__) && defined(__x86_64__) && defined(__GNUC__) && !defined(__clang__) && !defined(__FAST_MATH__)
++#include <immintrin.h>
++#define ORT_W8_GEMV_AVX2 1
++#endif
+ #include <cstring>
+ #include <memory>
+ #include <optional>
+@@ -28,6 +32,50 @@ namespace contrib {
+ 
+ namespace {
+ 
++#if defined(ORT_W8_GEMV_AVX2)
++// Consume one group of four output channels at a time. Keep the same eight
++// partial sums and final reduction as MlasSgemmKernelM1TransposeBAvx.
++// Separate rounding of the two products and the addition is intentional.
++__attribute__((target("avx2"), optimize("fp-contract=off"))) static void W8GemvFour(const float* a, const uint8_t* weights, const float* scales,
++                                                                                    const uint8_t* zero_points, const float* bias, float* y,
++                                                                                    size_t k, size_t block_size) {
++  const size_t blocks = k / block_size;
++  __m256 sums[4] = {};
++  for (size_t block = 0; block < blocks; ++block) {
++    __m256 scale[4];
++    __m256i offset[4];
++    for (size_t c = 0; c < 4; ++c) {
++      const size_t meta = c * blocks + block;
++      scale[c] = _mm256_set1_ps(scales[meta]);
++      offset[c] = _mm256_set1_epi32(zero_points ? zero_points[meta] : 128);
++    }
++
++    const size_t start = block * block_size;
++    for (size_t i = start; i < start + block_size; i += 8) {
++      const __m256 x = _mm256_loadu_ps(a + i);
++      for (size_t c = 0; c < 4; ++c) {
++        const auto bytes = _mm_loadl_epi64(reinterpret_cast<const __m128i*>(weights + c * k + i));
++        const auto centered = _mm256_sub_epi32(_mm256_cvtepu8_epi32(bytes), offset[c]);
++        const __m256 w = _mm256_mul_ps(_mm256_cvtepi32_ps(centered), scale[c]);
++        sums[c] = _mm256_add_ps(sums[c], _mm256_mul_ps(x, w));
++      }
++    }
++  }
++
++  // Transpose each half, add lanes 0,1,2,3 in order, then join the halves.
++  const __m256 ab0 = _mm256_unpacklo_ps(sums[0], sums[1]);
++  const __m256 ab1 = _mm256_unpackhi_ps(sums[0], sums[1]);
++  const __m256 cd0 = _mm256_unpacklo_ps(sums[2], sums[3]);
++  const __m256 cd1 = _mm256_unpackhi_ps(sums[2], sums[3]);
++  __m256 sum = _mm256_shuffle_ps(ab0, cd0, _MM_SHUFFLE(1, 0, 1, 0));
++  sum = _mm256_add_ps(sum, _mm256_shuffle_ps(ab0, cd0, _MM_SHUFFLE(3, 2, 3, 2)));
++  sum = _mm256_add_ps(sum, _mm256_shuffle_ps(ab1, cd1, _MM_SHUFFLE(1, 0, 1, 0)));
++  sum = _mm256_add_ps(sum, _mm256_shuffle_ps(ab1, cd1, _MM_SHUFFLE(3, 2, 3, 2)));
++  const __m128 reduced = _mm_add_ps(_mm256_castps256_ps128(sum), _mm256_extractf128_ps(sum, 1));
++  _mm_storeu_ps(y, _mm_add_ps(reduced, bias ? _mm_loadu_ps(bias) : _mm_setzero_ps()));
++}
++#endif
++
+ // MatMulNBits op input indices.
+ // These should match the inputs names specified in the op schema.
+ namespace InputIndex {
+@@ -1884,6 +1932,39 @@ Status MatMulNBits<T1>::Compute(OpKernelContext* ctx) const {
+     }
+   }
+ 
++#if defined(ORT_W8_GEMV_AVX2)
++  // The existing packed path keeps priority. Only the one-row FP32 fallback
++  // with full, byte-wide blocks has the layout used by W8GemvFour.
++  if constexpr (std::is_same_v<T1, float>) {
++    if (nbits_ == 8 && compute_type_ == SQNBIT_CompFp32 && column_wise_quant_ &&
++        b && scales && !reorder_idx && (!zero_points || zero_points->IsDataType<uint8_t>()) &&
++        helper.M() == 1 && helper.OutputOffsets().size() == 1 &&
++        helper.LeftOffsets()[0] == 0 && helper.RightOffsets()[0] == 0 && helper.OutputOffsets()[0] == 0 &&
++        K_ > 0 && block_size_ >= 8 && block_size_ % 8 == 0 && K_ % block_size_ == 0 &&
++        N_ % 4 == 0 && N_ <= static_cast<size_t>(INT32_MAX) &&
++        Info().template GetAttrOrDefault<int64_t>("accuracy_level", 0) < 4 &&
++        __builtin_cpu_supports("avx2")) {
++      LOGS(ctx->Logger(), INFO) << "MatMulNBits: W8 FP32 AVX2 GEMV, K=" << K_ << ", N=" << N_;
++      const auto* x = a->Data<float>();
++      const auto* w = b->Data<uint8_t>();
++      const auto* s = scales->Data<float>();
++      const auto* z = zero_points ? zero_points->Data<uint8_t>() : nullptr;
++      const auto* add = bias ? bias->Data<float>() : nullptr;
++      auto* out = y->MutableData<float>();
++      const size_t blocks = K_ / block_size_;
++      concurrency::ThreadPool::TryBatchParallelFor(
++          thread_pool, static_cast<std::ptrdiff_t>(N_ / 4),
++          [&](std::ptrdiff_t group) {
++            const size_t n = static_cast<size_t>(group) * 4;
++            W8GemvFour(x, w + n * K_, s + n * blocks, z ? z + n * blocks : nullptr,
++                       add ? add + n : nullptr, out + n, K_, block_size_);
++          },
++          0);
++      return Status::OK();
++    }
++  }
++#endif
++
+   // TODO(hasesh): Should this logging level be warning ?
+   LOGS(ctx->Logger(), INFO) << "Falling back to using unpacked compute mode for the Matmul operation "
+                                "(i.e.) the weights will be de-quantized to fp32 before invoking "

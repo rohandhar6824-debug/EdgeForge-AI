@@ -1,5 +1,9 @@
 # Quantivraxis AI
 
+**Native CPU benchmarks** · [Quantivraxis AI 3.0](benchmarks/w8/v3/README.md) compares two ONNX Runtime builds on Linux. The [reproduction guide](benchmarks/w8/v3/REPRODUCE.md) includes an offline audit and instructions for running the experiment.
+
+## Cache replay experiments
+
 **Why can retrying the last token still give a different answer?**
 
 A CPU inference experiment by Rohan Dhar, developed with ChatGPT and Codex assistance. Experimental release candidate v1.5.0-rc.1.
