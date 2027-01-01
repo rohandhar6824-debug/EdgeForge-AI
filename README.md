@@ -2,6 +2,8 @@
 
 **Native CPU benchmarks** · [Quantivraxis AI 3.0](benchmarks/w8/v3/README.md) compares two ONNX Runtime builds on Linux. The [reproduction guide](benchmarks/w8/v3/REPRODUCE.md) includes an offline audit and instructions for running the experiment.
 
+**Windows x64** · [Run the W8 tests](benchmarks/w8/windows/README.md) for [ONNX Runtime #34150](https://github.com/microsoft/onnxruntime/issues/34150). The test records the actual processor and compares the output with the stock CPU operator at both precision levels.
+
 ## Cache replay experiments
 
 **Why can retrying the last token still give a different answer?**

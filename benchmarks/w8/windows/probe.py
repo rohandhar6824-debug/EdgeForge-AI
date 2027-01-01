@@ -22,16 +22,29 @@ def digest(p):
 
 def generate(dest):
     patch = (ROOT / "portable-w8.patch").read_text()
-    section = patch.split("+// BEGIN W8_GEMV_KERNEL\n")[1].split("+// END W8_GEMV_KERNEL")[0]
+    section = patch.split("+// BEGIN W8_GEMV_KERNEL\n")[1].split(
+        "+// END W8_GEMV_KERNEL"
+    )[0]
     if not all(line.startswith("+") for line in section.splitlines()):
         raise ValueError("Unexpected patch context")
     text = "\n".join(line[1:] for line in section.splitlines()) + "\n"
     (dest / "w8_generated.h").write_text(text, encoding="utf-8")
 
 
-def build(dest):
+def build(dest, *, adapter=False):
+    dest = dest.resolve()
     generate(dest)
     shutil.copyfile(ROOT / "probe.cc", dest / "probe.cc")
+    if adapter:
+        include = ROOT.parent / "v3" / "include"
+        for header in (
+            "onnxruntime_c_api.h",
+            "onnxruntime_ep_c_api.h",
+            "onnxruntime_error_code.h",
+        ):
+            shutil.copyfile(include / header, dest / header)
+        shutil.copyfile(ROOT / "ort_ops.cc", dest / "ort_ops.cc")
+    source = "ort_ops.cc" if adapter else "probe.cc"
     if os.name == "nt":
         lib = dest / "qvprobe.dll"
         args = [
@@ -42,12 +55,13 @@ def build(dest):
             "/LD",
             "/O2",
             "/fp:strict",
-            "probe.cc",
+            source,
             "/Fe:qvprobe.dll",
         ]
         if shutil.which("cl.exe") is None:
             vswhere = (
-                Path(os.environ["ProgramFiles(x86)"]) / "Microsoft Visual Studio/Installer/vswhere.exe"
+                Path(os.environ["ProgramFiles(x86)"])
+                / "Microsoft Visual Studio/Installer/vswhere.exe"
             )
             home = subprocess.check_output(
                 [
@@ -64,11 +78,15 @@ def build(dest):
             ).strip()
             if not home:
                 raise RuntimeError("MSVC x64 build tools required")
-            env = dict(os.environ, QV_VARS=str(Path(home) / "VC/Auxiliary/Build/vcvars64.bat"))
+            env = dict(
+                os.environ, QV_VARS=str(Path(home) / "VC/Auxiliary/Build/vcvars64.bat")
+            )
             (dest / "compile.cmd").write_text(
                 '@echo off\ncall "%QV_VARS%" || exit /b 1\n' + " ".join(args) + "\n"
             )
-            subprocess.run(["cmd.exe", "/d", "/c", "compile.cmd"], cwd=dest, env=env, check=True)
+            subprocess.run(
+                ["cmd.exe", "/d", "/c", "compile.cmd"], cwd=dest, env=env, check=True
+            )
         else:
             subprocess.run(args, cwd=dest, check=True)
     else:
@@ -81,7 +99,7 @@ def build(dest):
                 "-fPIC",
                 "-O3",
                 "-ffp-contract=off",
-                "probe.cc",
+                source,
                 "-o",
                 lib,
             ],
@@ -121,9 +139,15 @@ def check(lib):
             k = g * bs
             for mask in range(16):
                 pad = mask >> 2
-                x = (ct.c_float * (k + pad))(*(rng.uniform(-1, 1) for _ in range(k + pad)))
-                w = (ct.c_ubyte * (4 * k + pad)).from_buffer_copy(rng.randbytes(4 * k + pad))
-                scales = (ct.c_float * (4 * g))(*(rng.uniform(-1, 1) for _ in range(4 * g)))
+                x = (ct.c_float * (k + pad))(
+                    *(rng.uniform(-1, 1) for _ in range(k + pad))
+                )
+                w = (ct.c_ubyte * (4 * k + pad)).from_buffer_copy(
+                    rng.randbytes(4 * k + pad)
+                )
+                scales = (ct.c_float * (4 * g))(
+                    *(rng.uniform(-1, 1) for _ in range(4 * g))
+                )
                 z = (ct.c_ubyte * (4 * g)).from_buffer_copy(rng.randbytes(4 * g))
                 bias = (ct.c_float * 4)(*(rng.uniform(-1, 1) for _ in range(4)))
                 y = (ct.c_float * 6)(-77, 0, 0, 0, 0, 77)
@@ -147,7 +171,10 @@ def check(lib):
                         delta = w[pad + c * k + i] - (z[j] if mask & 1 else 128)
                         value = f32(delta * scales[j])
                         lane[i % 8] = f32(lane[i % 8] + f32(x[pad + i] * value))
-                    left, right = [f32(f32(f32(a + b) + d) + e) for a, b, d, e in [lane[:4], lane[4:]]]
+                    left, right = [
+                        f32(f32(f32(a + b) + d) + e)
+                        for a, b, d, e in [lane[:4], lane[4:]]
+                    ]
                     expected = f32(f32(left + right) + (bias[c] if mask & 2 else 0.0))
                     if struct.pack("f", y[c + 1]) != struct.pack("f", expected):
                         raise ValueError(
